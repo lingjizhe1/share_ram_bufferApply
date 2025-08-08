@@ -1,0 +1,47 @@
+{
+    "files.associations": {
+        "l1c_fence_demo.h": "c",
+        "can_test.h": "c",
+        "share_buffer.h": "c"
+    },
+    "files.exclude": {
+        "**/boards/hpm5300evk/**": true,
+        "**/boards/hpm5301evklite/**": true,
+        "**/boards/hpm5e00evk/**": true,
+        "**/boards/hpm6200evk/**": true,
+        "**/boards/hpm6300evk/**": true,
+        "**/boards/hpm6750evkmini/**": true,
+        "**/boards/hpm6800evk/**": true,
+        "**/boards/hpm6e00evk/**": true,
+        "**/boards/hpm6p00evk/**": true,
+        "**/boards/extension/**": true,
+        "**/boards/openocd/**": true,
+        "**/soc/HPM5300/**": true,
+        "**/soc/HPM5E00/**": true,
+        "**/soc/HPM6200/**": true,
+        "**/soc/HPM6300/**": true,
+        "**/soc/HPM6800/**": true,
+        "**/soc/HPM6E00/**": true,
+        "**/soc/HPM6P00/**": true
+    },
+    "search.exclude": {
+        "**/boards/hpm5300evk/**": true,
+        "**/boards/hpm5301evklite/**": true,
+        "**/boards/hpm5e00evk/**": true,
+        "**/boards/hpm6200evk/**": true,
+        "**/boards/hpm6300evk/**": true,
+        "**/boards/hpm6750evkmini/**": true,
+        "**/boards/hpm6800evk/**": true,
+        "**/boards/hpm6e00evk/**": true,
+        "**/boards/hpm6p00evk/**": true,
+        "**/boards/extension/**": true,
+        "**/boards/openocd/**": true,
+        "**/soc/HPM5300/**": true,
+        "**/soc/HPM5E00/**": true,
+        "**/soc/HPM6200/**": true,
+        "**/soc/HPM6300/**": true,
+        "**/soc/HPM6800/**": true,
+        "**/soc/HPM6E00/**": true,
+        "**/soc/HPM6P00/**": true
+    }
+}

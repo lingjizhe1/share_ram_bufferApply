@@ -1,0 +1,2169 @@
+***********************************************************************************************
+***                                                                                         ***
+***                                    LINK INFORMATION                                     ***
+***                                                                                         ***
+***********************************************************************************************
+
+Linker version:
+
+  SEGGER RISC-V Linker 4.40.0 compiled Sep 26 2024 18:37:24
+  Copyright (c) 2017-2024 SEGGER Microcontroller GmbH    www.segger.com
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                     MODULE SUMMARY                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory use by input file:
+
+  Object File                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  board.c.o                                           3 386       1 274                       6
+  can_test.c.o                                          424       1 295                        
+  hpm_bootheader.c.o                                                144                        
+  hpm_can_drv.c.o                                     3 644         175                        
+  hpm_clock_drv.c.o                                   1 332         160                       4
+  hpm_debug_console.c.o                                 236                       4           8
+  hpm_femc_drv.c.o                                    2 182                                    
+  hpm_gpio_drv.c.o                                      110                                    
+  hpm_gptmr_drv.c.o                                     436                                    
+  hpm_l1c_drv.c.o                                       302         139                        
+  hpm_pcfg_drv.c.o                                       72                                    
+  hpm_pllctl_drv.c.o                                  1 310          24                        
+  hpm_pmp_drv.c.o                                       946         128                        
+  hpm_sysctl_drv.c.o                                    694                                    
+  hpm_uart_drv.c.o                                    1 324          20                        
+  multicore_common.c.o                                  492          58                      32
+  pinmux.c.o                                            980                                    
+  reset.c.o                                             200                                    
+  sec_core_img.c.o                                               42 260                        
+  share_buffer.c.o                                      118                                    
+  startup.s.o                                           140         512                        
+  system.c.o                                            134                                    
+  tran_receTest.c.o                                   1 048         521                  12 215
+  trap.c.o                                              416          64                        
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (24 objects)                              19 926      46 774           4      12 265
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  heapops_basic_rv32imac_balanced.a                      18                                   4
+  libc_rv32imac_balanced.a                           10 618       1 774                      24
+  mbops_timeops_rv32imac_balanced.a                     214         549          20           4
+  SEGGER_RV32_crtinit_rv32imac_balanced.a                68                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (4 archives)                              10 918       2 323          20          32
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Linker created (shared data, fills, blocks):                    1 664                  32 768
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                             30 844      50 761          24      45 065
+  =============================================  ==========  ==========  ==========  ==========
+
+Memory use by archive member:
+
+  Archive member                                    RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+                                                      3 148         248                        
+  convops.o (libc_rv32imac_balanced.a)                  134                                    
+  execops.o (libc_rv32imac_balanced.a)                  232          30                      24
+  fileops.o (libc_rv32imac_balanced.a)                   70                                    
+  floatasmops_rv.o (libc_rv32imac_balanced.a)         3 108         256                        
+  floatops.o (libc_rv32imac_balanced.a)                 682                                    
+  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+                                                         18                                   4
+  intasmops_rv.o (libc_rv32imac_balanced.a)              38                                    
+  intops.o (libc_rv32imac_balanced.a)                 2 134       1 024                        
+  mbops.o (mbops_timeops_rv32imac_balanced.a)           214         549          20           4
+  prinops.o (libc_rv32imac_balanced.a)                  496         192                        
+  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+                                                         68                                    
+  strasmops_rv.o (libc_rv32imac_balanced.a)             342                                    
+  strops.o (libc_rv32imac_balanced.a)                   152                                    
+  utilops.o (libc_rv32imac_balanced.a)                   82          24                        
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (15 members from 4 archives)              10 918       2 323          20          32
+  Objects (24 files)                                 19 926      46 774           4      12 265
+  Linker created (shared data, fills, blocks):                    1 664                  32 768
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                             30 844      50 761          24      45 065
+  =============================================  ==========  ==========  ==========  ==========
+
+Memory use by linker:
+
+  Description                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Initialization table                                            1 636                        
+  Memory for block 'heap'                                                                16 384
+  Memory for block 'stack'                                                               16 384
+  Merged section data (32-bit)                                       28                        
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (linker created):                                      1 664                  32 768
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Objects (24 files)                                 19 926      46 774           4      12 265
+  Archives (4 files)                                 10 918       2 323          20          32
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                             30 844      50 761          24      45 065
+  =============================================  ==========  ==========  ==========  ==========
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                     SECTION DETAIL                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Sections by address:
+
+  Range              Symbol or [section] Name         Size  Al  Init  Ac  Object File
+  -----------------  -------------------------  ----------  --  ----  --  -----------
+  00000000-000001ff  __vector_table                    512  512
+                                                                Init  RO  startup.s.o
+  00000200-000003a9  board_can_isr                     426   4  Init  RX  tran_receTest.c.o
+  000003aa-000003ab  ( ALIGN .=.+2 )                     2   -  ----  -   -
+  000003ac-00000505  irq_handler_trap                  346   4  Init  RX  trap.c.o
+  00000506-00000507  ( ALIGN .=.+2 )                     2   -  ----  -   -
+  00000508-0000050b  $x.1                                4   4  Init  RX  startup.s.o
+  0000050c-000005dd  board_timer_isr                   210   4  Init  RX  board.c.o
+  000005de-000005df  ( ALIGN .=.+2 )                     2   -  ----  -   -
+  000005e0-000bbfff  ( UNUSED .=.+768544 )         768 544   -  ----  -   -
+  000bc000-000bffff  [.bss.block.stack]             16 384  16  None  ZI  [ Linker created ]
+  01080000-01080013  __SEGGER_RTL_global_locale
+                                                        20   4  Init  RW  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  01080014-01080063  s_can_rx_buf                       80   4  Zero  ZI  tran_receTest.c.o
+  01080064-0108007b  __SEGGER_RTL_aSigTab               24   4  Zero  ZI  execops.o (libc_rv32imac_balanced.a)
+  0108007c-0108007f  timer_cb                            4   4  Zero  ZI  board.c.o
+  01080080-01080083  hpm_core_clock                      4   4  Zero  ZI  hpm_clock_drv.c.o
+  01080084-01080087  g_console_uart                      4   4  Zero  ZI  hpm_debug_console.c.o
+  01080088-0108008b  error_flags                         4   4  Zero  ZI  tran_receTest.c.o
+  0108008c-0108008f  __SEGGER_RTL_stdout_file            4   4  Zero  ZI  hpm_debug_console.c.o
+  01080090-01080093  __SEGGER_RTL_locale_ptr             4   4  Zero  ZI  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  01080094-01080097  __SEGGER_RTL_heap_globals           4   4  Zero  ZI  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  01080098-01080098  invert_led_level                    1   1  Zero  ZI  board.c.o
+  01080099-01080099  i.0                                 1   1  Zero  ZI  board.c.o
+  0108009a-0108009a  has_sent_out                        1   1  Zero  ZI  tran_receTest.c.o
+  0108009b-0108009b  has_new_rcv_msg                     1   1  Zero  ZI  tran_receTest.c.o
+  0108009c-0108009c  has_error                           1   1  Zero  ZI  tran_receTest.c.o
+  0108009d-0108009f  ( UNUSED .=.+3 )                    3   -  ----  -   -
+  010800a0-010800a3  stdout                              4   4  Init  RW  hpm_debug_console.c.o
+  010800a4-0117bfff  ( UNUSED .=.+1032028 )      1 032 028   -  ----  -   -
+  0117c000-0117ef5f  ram_buffer_block               12 128  64  Zero  ZI  tran_receTest.c.o
+  0117ef60-0117ef7f  ( ALIGN .=.+32 )                   32   -  ----  -   -
+  0117ef80-3fffffff  ( UNUSED .=.+1055395968 )  1 055 395 968
+                                                             -  ----  -   -
+  40000000-40003fff  [.bss.block.heap]              16 384   8  None  ZI  [ Linker created ]
+  40004000-40bfffff  ( UNUSED .=.+12566528 )    12 566 528   -  ----  -   -
+  40c00000-40c0001f  s_dma_ctx                          32   4  None  ZI  multicore_common.c.o
+  40c00020-800003ff  ( UNUSED .=.+1061159904 )  1 061 159 904
+                                                             -  ----  -   -
+  80000400-8000040f  option                             16   4  Cnst  RO  board.c.o
+  80000410-80000fff  ( UNUSED .=.+3056 )             3 056   -  ----  -   -
+  80001000-8000100f  header                             16   4  Cnst  RO  hpm_bootheader.c.o
+  80001010-8000108f  fw_info                           128   4  Cnst  RO  hpm_bootheader.c.o
+  80001090-80002fff  ( UNUSED .=.+8048 )             8 048   -  ----  -   -
+  80003000-80003087  $x.0                              136   2  Code  RX  startup.s.o
+  80003088-8000309f  [.rodata]                          24   8  Cnst  RO  hpm_pllctl_drv.c.o
+  800030a0-8000313f  __SEGGER_RTL_ipow10               160   8  Cnst  RO  prinops.o (libc_rv32imac_balanced.a)
+  80003140-80003143  sec_core_img_size                   4   4  Cnst  RO  sec_core_img.c.o
+  80003144-8000d653  sec_core_img                   42 256   4  Cnst  RO  sec_core_img.c.o
+  8000d654-8000d693  [.rodata.exception_handler]
+                                                        64   4  Cnst  RO  trap.c.o
+  8000d694-8000d697  s_adc_clk_mux_node                  4   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d698-8000d69b  s_i2s_clk_mux_node                  4   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d69c-8000d6ab  s_wdgs                             16   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d6ac-8000d6df  [.rodata.clock_get_frequency]
+                                                        52   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d6e0-8000d6ff  [.rodata.get_frequency_for_source]
+                                                        32   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d700-8000d733  [.rodata.clock_set_source_divider]
+                                                        52   4  Cnst  RO  hpm_clock_drv.c.o
+  8000d734-8000d747  [.rodata.uart_init]                20   4  Cnst  RO  hpm_uart_drv.c.o
+  8000d748-8000d787  [.rodata.write_pmp_addr]           64   4  Cnst  RO  hpm_pmp_drv.c.o
+  8000d788-8000d7c7  [.rodata.write_pma_addr]           64   4  Cnst  RO  hpm_pmp_drv.c.o
+  8000d7c8-8000d7e3  [.rodata.can_get_data_words_from_dlc]
+                                                        28   4  Cnst  RO  hpm_can_drv.c.o
+  8000d7e4-8000d843  [.rodata]                          96   4  Cnst  RO  hpm_can_drv.c.o
+  8000d844-8000d85b  [.rodata.can_read_received_message]
+                                                        24   4  Cnst  RO  hpm_can_drv.c.o
+  8000d85c-8000d95b  __SEGGER_RTL_fdiv_reciprocal_table
+                                                       256   4  Cnst  RO  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  8000d95c-8000dd5b  __SEGGER_RTL_Moeller_inverse_lut
+                                                     1 024   4  Cnst  RO  intops.o (libc_rv32imac_balanced.a)
+  8000dd5c-8000dd73  __SEGGER_RTL_aPower2f              24   4  Cnst  RO  utilops.o (libc_rv32imac_balanced.a)
+  8000dd74-8000dd83  __SEGGER_RTL_hex_lc                16   4  Cnst  RO  prinops.o (libc_rv32imac_balanced.a)
+  8000dd84-8000dd93  __SEGGER_RTL_hex_uc                16   4  Cnst  RO  prinops.o (libc_rv32imac_balanced.a)
+  8000dd94-8000ddc3  [.rodata.libc.__SEGGER_RTL_vfprintf_short_float_long.str1.4]
+                                                        48   4  Cnst  RO  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  8000ddc4-8000de8b  [.rodata.libc.__SEGGER_RTL_vfprintf_short_float_long]
+                                                       200   4  Cnst  RO  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  8000de8c-8000de97  __SEGGER_RTL_c_locale              12   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000de98-8000deef  __SEGGER_RTL_c_locale_data
+                                                        88   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000def0-8000df0f  __SEGGER_RTL_codeset_ascii
+                                                        32   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000df10-8000df8f  __SEGGER_RTL_ascii_ctype_map
+                                                       128   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000df90-8000dfab  [.srodata.merged.cst4]             28   4  Cnst  RO  [ Linker created ]
+  8000dfac-8000dfe5  [.rodata]                          58   4  Cnst  RO  multicore_common.c.o
+  8000dfe6-8000dfff  can_clear_tx_rx_flags              26   2  Code  RX  tran_receTest.c.o
+  8000e000-8000e4e9  [.rodata]                       1 258   4  Cnst  RO  board.c.o
+  8000e4ea-8000e51f  can_clear_error_interrupt_flags
+                                                        54   2  Code  RX  tran_receTest.c.o
+  8000e520-8000e53d  [.rodata.libc.__SEGGER_RTL_X_assert.str1.4]
+                                                        30   4  Cnst  RO  execops.o (libc_rv32imac_balanced.a)
+  8000e53e-8000e57d  main                               64   2  Code  RX  tran_receTest.c.o
+  8000e57e-8000e57f  __SEGGER_RTL_SIGNAL_SIG_DFL
+                                                         2   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  8000e580-8000e589  [.rodata.libc.__SEGGER_RTL_find_locale.str1.4]
+                                                        10   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000e58a-8000e5d7  share_buffer_init                  78   2  Code  RX  share_buffer.c.o
+  8000e5d8-8000e5d9  __SEGGER_RTL_data_utf8_period
+                                                         2   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000e5da-8000e60b  sysctl_release_cpu                 50   2  Code  RX  multicore_common.c.o
+  8000e60c-8000e645  __SEGGER_RTL_c_locale_day_names
+                                                        58   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000e646-8000e66f  sysctl_is_cpu_released             42   2  Code  RX  multicore_common.c.o
+  8000e670-8000e878  [.rodata]                         521   4  Cnst  RO  tran_receTest.c.o
+  8000e879-8000e879  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000e87a-8000e97d  multicore_release_cpu             260   2  Code  RX  multicore_common.c.o
+  8000e97e-8000e97f  __SEGGER_RTL_SIGNAL_SIG_IGN
+                                                         2   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  8000e980-8000e980  __SEGGER_RTL_data_empty_string
+                                                         1   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000e981-8000e981  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000e982-8000e993  syscall_handler                    18   2  Code  RX  trap.c.o
+  8000e994-8000e9c4  __SEGGER_RTL_c_locale_abbrev_month_names
+                                                        49   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000e9c5-8000e9c5  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000e9c6-8000ea1f  system_init                        90   2  Code  RX  system.c.o
+  8000ea20-8000ea3c  __SEGGER_RTL_c_locale_abbrev_day_names
+                                                        29   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000ea3d-8000ea3d  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000ea3e-8000ea67  sysctl_resource_target_is_busy
+                                                        42   2  Code  RX  hpm_sysctl_drv.c.o
+  8000ea68-8000ea74  __SEGGER_RTL_ascii_ctype_mask
+                                                        13   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000ea75-8000ea75  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000ea76-8000eaa3  sysctl_clock_target_is_busy
+                                                        46   2  Code  RX  hpm_sysctl_drv.c.o
+  8000eaa4-8000eaac  __SEGGER_RTL_c_locale_time_format
+                                                         9   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000eaad-8000eaad  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000eaae-8000eb1b  sysctl_set_cpu_entry              110   2  Code  RX  hpm_sysctl_drv.c.o
+  8000eb1c-8000eb24  __SEGGER_RTL_c_locale_date_format
+                                                         9   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000eb25-8000eb25  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000eb26-8000ebc9  sysctl_config_clock               164   2  Code  RX  hpm_sysctl_drv.c.o
+  8000ebca-8000ebcb  __SEGGER_RTL_SIGNAL_SIG_ERR
+                                                         2   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  8000ebcc-8000f0da  [.rodata]                       1 295   4  Cnst  RO  can_test.c.o
+  8000f0db-8000f0db  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f0dc-8000f166  [.rodata]                         139   4  Cnst  RO  hpm_l1c_drv.c.o
+  8000f167-8000f167  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f168-8000f182  s_can_bit_timing_tbl               27   4  Cnst  RO  hpm_can_drv.c.o
+  8000f183-8000f183  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f184-8000f192  __SEGGER_RTL_c_locale_date_time_format
+                                                        15   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000f193-8000f193  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f194-8000f19a  __SEGGER_RTL_c_locale_am_pm_indicator
+                                                         7   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000f19b-8000f19b  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f19c-8000f1f2  __SEGGER_RTL_c_locale_month_names
+                                                        87   4  Cnst  RO  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8000f1f3-8000f1f3  ( ALIGN .=.+1 )                     1   -  ----  -   -
+  8000f1f4-8000f25d  pllctl_get_div                    106   2  Code  RX  hpm_clock_drv.c.o
+  8000f25e-8000f321  clock_get_frequency               196   2  Code  RX  hpm_clock_drv.c.o
+  8000f322-8000f38f  get_frequency_for_ip_in_common_group
+                                                       110   2  Code  RX  hpm_clock_drv.c.o
+  8000f390-8000f469  clock_set_source_divider          218   2  Code  RX  hpm_clock_drv.c.o
+  8000f46a-8000f4a3  clock_add_to_group                 58   2  Code  RX  hpm_clock_drv.c.o
+  8000f4a4-8000f4d7  clock_update_core_clock            52   2  Code  RX  hpm_clock_drv.c.o
+  8000f4d8-8000f529  l1c_op                             82   2  Code  RX  hpm_l1c_drv.c.o
+  8000f52a-8000f55d  l1c_dc_enable                      52   2  Code  RX  hpm_l1c_drv.c.o
+  8000f55e-8000f58b  l1c_ic_enable                      46   2  Code  RX  hpm_l1c_drv.c.o
+  8000f58c-8000f5e3  l1c_dc_flush                       88   2  Code  RX  hpm_l1c_drv.c.o
+  8000f5e4-8000f5ed  l1c_dc_enable_writearound          10   2  Code  RX  hpm_l1c_drv.c.o
+  8000f5ee-8000f613  pllctl_xtal_set_rampup_time
+                                                        38   2  Code  RX  board.c.o
+  8000f614-8000f6e1  pcfg_dcdc_switch_to_dcm_mode
+                                                       206   2  Code  RX  board.c.o
+  8000f6e2-8000f7fd  board_print_clock_freq            284   2  Code  RX  board.c.o
+  8000f7fe-8000f83f  board_print_banner                 66   2  Code  RX  board.c.o
+  8000f840-8000f931  board_timer_create                242   2  Code  RX  board.c.o
+  8000f932-8000fb49  board_init_pmp                    536   2  Code  RX  board.c.o
+  8000fb4a-8000fd2f  board_init_clock                  486   2  Code  RX  board.c.o
+  8000fd30-8000fd85  uart_default_config                86   2  Code  RX  hpm_uart_drv.c.o
+  8000fd86-8000fdd3  uart_send_byte                     78   2  Code  RX  hpm_uart_drv.c.o
+  8000fdd4-8000fde9  femc_enable                        22   2  Code  RX  hpm_femc_drv.c.o
+  8000fdea-8000fe0b  femc_disable                       34   2  Code  RX  hpm_femc_drv.c.o
+  8000fe0c-8000fe1d  femc_make_cmd                      18   2  Code  RX  hpm_femc_drv.c.o
+  8000fe1e-8000fe2f  femc_is_write_cmd                  18   2  Code  RX  hpm_femc_drv.c.o
+  8000fe30-8000febd  femc_issue_ip_cmd                 142   2  Code  RX  hpm_femc_drv.c.o
+  8000febe-8000ff43  femc_default_config               134   2  Code  RX  hpm_femc_drv.c.o
+  8000ff44-80010061  femc_init                         286   2  Code  RX  hpm_femc_drv.c.o
+  80010062-800100b3  femc_convert_actual_size_to_memory_size
+                                                        82   2  Code  RX  hpm_femc_drv.c.o
+  800100b4-800100e9  ns2cycle                           54   2  Code  RX  hpm_femc_drv.c.o
+  800100ea-80010157  read_pmp_cfg                      110   2  Code  RX  hpm_pmp_drv.c.o
+  80010158-800101fd  write_pmp_addr                    166   2  Code  RX  hpm_pmp_drv.c.o
+  800101fe-8001026b  read_pma_cfg                      110   2  Code  RX  hpm_pmp_drv.c.o
+  8001026c-80010311  write_pma_addr                    166   2  Code  RX  hpm_pmp_drv.c.o
+  80010312-800103e3  pmp_config                        210   2  Code  RX  hpm_pmp_drv.c.o
+  800103e4-80010451  gpio_set_pin_output_with_initial
+                                                       110   2  Code  RX  hpm_gpio_drv.c.o
+  80010452-800104c3  gptmr_channel_get_default_config
+                                                       114   2  Code  RX  hpm_gptmr_drv.c.o
+  800104c4-80010605  gptmr_channel_config              322   2  Code  RX  hpm_gptmr_drv.c.o
+  80010606-800106b3  pllctl_pll_poweron                174   2  Code  RX  hpm_pllctl_drv.c.o
+  800106b4-80010715  can_set_node_mode                  98   2  Code  RX  hpm_can_drv.c.o
+  80010716-80010753  can_select_tx_buffer_priority_mode
+                                                        62   2  Code  RX  hpm_can_drv.c.o
+  80010754-80010791  can_enable_self_ack                62   2  Code  RX  hpm_can_drv.c.o
+  80010792-800107cf  can_enable_can_fd_iso_mode
+                                                        62   2  Code  RX  hpm_can_drv.c.o
+  800107d0-800107f9  can_enable_tx_rx_irq               42   2  Code  RX  hpm_can_drv.c.o
+  800107fa-80010823  can_enable_error_irq               42   2  Code  RX  hpm_can_drv.c.o
+  80010824-8001085d  can_disable_filter                 58   2  Code  RX  hpm_can_drv.c.o
+  8001085e-800108b3  can_set_slow_speed_timing          86   2  Code  RX  hpm_can_drv.c.o
+  800108b4-80010959  is_can_bit_timing_param_valid
+                                                       166   2  Code  RX  hpm_can_drv.c.o
+  8001095a-80010a3b  can_set_bit_timing                226   2  Code  RX  hpm_can_drv.c.o
+  80010a3c-80010b65  can_set_filter                    298   2  Code  RX  hpm_can_drv.c.o
+  80010b66-80010bd3  can_get_data_words_from_dlc
+                                                       110   2  Code  RX  hpm_can_drv.c.o
+  80010bd4-80010e99  can_init                          710   2  Code  RX  hpm_can_drv.c.o
+  80010e9a-80010f03  __SEGGER_RTL_xtoa                 106   2  Code  RX  convops.o (libc_rv32imac_balanced.a)
+  80010f04-80010f1f  itoa                               28   2  Code  RX  convops.o (libc_rv32imac_balanced.a)
+  80010f20-80010f65  fwrite                             70   2  Code  RX  fileops.o (libc_rv32imac_balanced.a)
+  80010f66-80010f6d  __subsf3                            8   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80010f6e-8001111b  __addsf3                          430   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  8001111c-80011155  __ltsf2                            58   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80011156-8001118b  __lesf2                            54   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  8001118c-800111bd  __gtsf2                            50   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  800111be-800111fb  __gesf2                            62   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  800111fc-8001122d  __fixunsdfsi                       50   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  8001122e-800112d7  __floatundisf                     170   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  800112d8-8001135d  __truncdfsf2                      134   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  8001135e-800113d7  __SEGGER_RTL_ldouble_to_double
+                                                       122   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  800113d8-800113e9  __SEGGER_RTL_float32_isnan
+                                                        18   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  800113ea-800113f7  __SEGGER_RTL_float32_isinf
+                                                        14   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  800113f8-80011409  __SEGGER_RTL_float32_isnormal
+                                                        18   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  8001140a-8001146f  floorf                            102   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  80011470-80011495  __ashldi3                          38   2  Code  RX  intasmops_rv.o (libc_rv32imac_balanced.a)
+  80011496-800118ad  __udivdi3                       1 048   2  Code  RX  intops.o (libc_rv32imac_balanced.a)
+  800118ae-80011ce1  __umoddi3                       1 076   2  Code  RX  intops.o (libc_rv32imac_balanced.a)
+  80011ce2-80011ceb  abs                                10   2  Code  RX  intops.o (libc_rv32imac_balanced.a)
+  80011cec-80011d71  memcpy                            134   2  Code  RX  strasmops_rv.o (libc_rv32imac_balanced.a)
+  80011d72-80011dc3  __SEGGER_RTL_pow10f                82   2  Code  RX  utilops.o (libc_rv32imac_balanced.a)
+  80011dc4-80011de5  __SEGGER_RTL_prin_flush            34   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80011de6-80011dff  __SEGGER_RTL_pre_padding           26   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80011e00-80011e21  __SEGGER_RTL_init_prin_l           34   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80011e22-80011e47  vfprintf                           38   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80011e48-80011e6b  printf                             36   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80011e6c-80011e7f  __SEGGER_init_heap                 20   2  Code  RX  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  80011e80-80011e91  __SEGGER_RTL_init_heap             18   2  Code  RX  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  80011e92-80011e9f  __SEGGER_RTL_ascii_toupper
+                                                        14   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  80011ea0-80011ead  __SEGGER_RTL_ascii_towupper
+                                                        14   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  80011eae-80011ed7  __SEGGER_RTL_ascii_mbtowc          42   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  80011ed8-80011eeb  can_get_tx_rx_flags                20   2  Code  RX  tran_receTest.c.o
+  80011eec-80011f07  can_get_error_interrupt_flags
+                                                        28   2  Code  RX  tran_receTest.c.o
+  80011f08-80011f99  ram_buffer_block_init             146   2  Code  RX  tran_receTest.c.o
+  80011f9a-8001202d  get_available_buffer_item         148   2  Code  RX  tran_receTest.c.o
+  8001202e-800120b5  write_can_data_to_shared_buffer
+                                                       136   2  Code  RX  tran_receTest.c.o
+  800120b6-8001225d  board_can_loopback_test_in_interrupt_mode
+                                                       424   2  Code  RX  can_test.c.o
+  8001225e-80012285  share_buffer_item_init             40   2  Code  RX  share_buffer.c.o
+  80012286-800122e5  core_local_mem_to_sys_address
+                                                        96   2  Code  RX  multicore_common.c.o
+  800122e6-80012311  rom_sdp_memcpy                     44   2  Code  RX  multicore_common.c.o
+  80012312-800123bd  _clean_up                         172   2  Code  RX  reset.c.o
+  800123be-800123d5  reset_handler                      24   2  Code  RX  reset.c.o
+  800123d6-800123d9  _init                               4   2  Code  RX  reset.c.o
+  800123da-800123dd  mchtmr_isr                          4   2  Code  RX  trap.c.o
+  800123de-800123e1  swi_isr                             4   2  Code  RX  trap.c.o
+  800123e2-8001240d  exception_handler                  44   2  Code  RX  trap.c.o
+  8001240e-80012439  enable_plic_feature                44   2  Code  RX  system.c.o
+  8001243a-8001245d  sysctl_valid_cpu_index             36   2  Code  RX  hpm_sysctl_drv.c.o
+  8001245e-80012585  sysctl_enable_group_resource
+                                                       296   2  Code  RX  hpm_sysctl_drv.c.o
+  80012586-80012681  get_frequency_for_source          252   2  Code  RX  hpm_clock_drv.c.o
+  80012682-80012755  get_frequency_for_i2s_or_adc
+                                                       212   2  Code  RX  hpm_clock_drv.c.o
+  80012756-80012785  get_frequency_for_wdg              48   2  Code  RX  hpm_clock_drv.c.o
+  80012786-800127a9  get_frequency_for_pwdg             36   2  Code  RX  hpm_clock_drv.c.o
+  800127aa-800127d5  clock_connect_group_to_cpu
+                                                        44   2  Code  RX  hpm_clock_drv.c.o
+  800127d6-800127ed  l1c_dc_invalidate_all              24   2  Code  RX  hpm_l1c_drv.c.o
+  800127ee-80012929  init_uart_pins                    316   2  Code  RX  pinmux.c.o
+  8001292a-80012b7d  init_femc_pins                    596   2  Code  RX  pinmux.c.o
+  80012b7e-80012ba5  init_can_pins                      40   2  Code  RX  pinmux.c.o
+  80012ba6-80012bc1  init_led_pins_as_gpio              28   2  Code  RX  pinmux.c.o
+  80012bc2-80012bed  sysctl_clock_set_preset            44   2  Code  RX  board.c.o
+  80012bee-80012c09  gptmr_enable_irq                   28   2  Code  RX  board.c.o
+  80012c0a-80012c2d  gptmr_check_status                 36   2  Code  RX  board.c.o
+  80012c2e-80012c41  gptmr_clear_status                 20   2  Code  RX  board.c.o
+  80012c42-80012c6d  gptmr_start_counter                44   2  Code  RX  board.c.o
+  80012c6e-80012ca1  gpio_read_pin                      52   2  Code  RX  board.c.o
+  80012ca2-80012cbd  gpio_write_port                    28   2  Code  RX  board.c.o
+  80012cbe-80012d0b  board_init_console                 78   2  Code  RX  board.c.o
+  80012d0c-80012dcd  board_turnoff_rgb_led             194   2  Code  RX  board.c.o
+  80012dce-80012ddd  board_get_led_gpio_off_level
+                                                        16   2  Code  RX  board.c.o
+  80012dde-80012dfd  board_init                         32   2  Code  RX  board.c.o
+  80012dfe-80012e0b  board_init_sdram_pins              14   2  Code  RX  board.c.o
+  80012e0c-80012e43  board_init_femc_clock              56   2  Code  RX  board.c.o
+  80012e44-80012e89  board_init_led_pins                70   2  Code  RX  board.c.o
+  80012e8a-80012f01  board_led_toggle                  120   2  Code  RX  board.c.o
+  80012f02-80012f13  board_init_can                     18   2  Code  RX  board.c.o
+  80012f14-80013003  board_init_can_clock              240   2  Code  RX  board.c.o
+  80013004-800130e7  _init_ext_ram                     228   2  Code  RX  board.c.o
+  800130e8-80013123  uart_modem_config                  60   2  Code  RX  hpm_uart_drv.c.o
+  80013124-800133b3  uart_calculate_baudrate           656   2  Code  RX  hpm_uart_drv.c.o
+  800133b4-8001352f  uart_init                         380   2  Code  RX  hpm_uart_drv.c.o
+  80013530-8001356f  uart_flush                         64   2  Code  RX  hpm_uart_drv.c.o
+  80013570-8001358b  femc_sw_reset                      28   2  Code  RX  hpm_femc_drv.c.o
+  8001358c-800135eb  femc_config_delay_cell             96   2  Code  RX  hpm_femc_drv.c.o
+  800135ec-80013647  femc_ip_cmd_done                   92   2  Code  RX  hpm_femc_drv.c.o
+  80013648-800136eb  femc_get_typical_sdram_config
+                                                       164   2  Code  RX  hpm_femc_drv.c.o
+  800136ec-8001374b  femc_convert_burst_len             96   2  Code  RX  hpm_femc_drv.c.o
+  8001374c-80013adf  femc_config_sdram                 916   2  Code  RX  hpm_femc_drv.c.o
+  80013ae0-80013b3b  write_pmp_cfg                      92   2  Code  RX  hpm_pmp_drv.c.o
+  80013b3c-80013b97  write_pma_cfg                      92   2  Code  RX  hpm_pmp_drv.c.o
+  80013b98-80013be3  pllctl_pll_powerdown               76   2  Code  RX  hpm_pllctl_drv.c.o
+  80013be4-80013c0f  pllctl_pll_is_enabled              44   2  Code  RX  hpm_pllctl_drv.c.o
+  80013c10-80013c37  pllctl_pll_is_locked               40   2  Code  RX  hpm_pllctl_drv.c.o
+  80013c38-80013e97  pllctl_init_int_pll_with_freq
+                                                       608   2  Code  RX  hpm_pllctl_drv.c.o
+  80013e98-80014007  pllctl_get_pll_freq_in_hz         368   2  Code  RX  hpm_pllctl_drv.c.o
+  80014008-8001403f  can_reset                          56   2  Code  RX  hpm_can_drv.c.o
+  80014040-80014077  can_disable_ptb_retransmission
+                                                        56   2  Code  RX  hpm_can_drv.c.o
+  80014078-800140af  can_disable_stb_retransmission
+                                                        56   2  Code  RX  hpm_can_drv.c.o
+  800140b0-800140eb  can_disable_tx_rx_irq              60   2  Code  RX  hpm_can_drv.c.o
+  800140ec-80014127  can_disable_error_irq              60   2  Code  RX  hpm_can_drv.c.o
+  80014128-8001414f  can_set_transmitter_delay_compensation
+                                                        40   2  Code  RX  hpm_can_drv.c.o
+  80014150-800141a3  can_set_fast_speed_timing          84   2  Code  RX  hpm_can_drv.c.o
+  800141a4-8001422b  find_optimal_prescaler            136   2  Code  RX  hpm_can_drv.c.o
+  8001422c-800143f1  can_calculate_bit_timing          454   2  Code  RX  hpm_can_drv.c.o
+  800143f2-80014455  can_fill_tx_buffer                100   2  Code  RX  hpm_can_drv.c.o
+  80014456-800144bf  can_send_message_nonblocking
+                                                       106   2  Code  RX  hpm_can_drv.c.o
+  800144c0-800145bd  can_read_received_message         254   2  Code  RX  hpm_can_drv.c.o
+  800145be-8001465d  can_get_default_config            160   2  Code  RX  hpm_can_drv.c.o
+  8001465e-800146a5  pcfg_dcdc_set_voltage              72   2  Code  RX  hpm_pcfg_drv.c.o
+  800146a6-80014705  console_init                       96   2  Code  RX  hpm_debug_console.c.o
+  80014706-80014779  __SEGGER_RTL_X_file_write         116   2  Code  RX  hpm_debug_console.c.o
+  8001477a-80014785  __SEGGER_RTL_X_file_stat           12   2  Code  RX  hpm_debug_console.c.o
+  80014786-80014791  __SEGGER_RTL_X_file_bufsize
+                                                        12   2  Code  RX  hpm_debug_console.c.o
+  80014792-800147af  __SEGGER_RTL_puts_no_nl            30   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  800147b0-800147db  signal                             44   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  800147dc-80014833  raise                              88   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  80014834-8001483d  abort                              10   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  8001483e-80014873  __SEGGER_RTL_X_assert              54   2  Code  RX  execops.o (libc_rv32imac_balanced.a)
+  80014874-80014b4b  __adddf3                          728   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014b4c-80014bfb  __mulsf3                          176   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014bfc-80014d0b  __muldf3                          272   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014d0c-80014e0b  __divsf3                          256   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014e0c-80014fcb  __divdf3                          448   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014fcc-80014ff7  __eqsf2                            44   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80014ff8-80015057  __fixunssfdi                       96   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  80015058-8001509f  __floatunsidf                      72   2  Code  RX  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  800150a0-800150c3  __trunctfsf2                       36   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  800150c4-800150c7  __SEGGER_RTL_float32_signbit
+                                                         4   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  800150c8-8001510b  ldexpf.localalias                  68   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  8001510c-80015137  frexpf                             44   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  80015138-80015237  fmodf                             256   2  Code  RX  floatops.o (libc_rv32imac_balanced.a)
+  80015238-8001529f  memset                            104   2  Code  RX  strasmops_rv.o (libc_rv32imac_balanced.a)
+  800152a0-80015307  strlen                            104   2  Code  RX  strasmops_rv.o (libc_rv32imac_balanced.a)
+  80015308-8001539f  strnlen                           152   2  Code  RX  strops.o (libc_rv32imac_balanced.a)
+  800153a0-800153ab  __SEGGER_RTL_stream_write          12   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  800153ac-80015447  __SEGGER_RTL_putc                 156   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80015448-80015471  __SEGGER_RTL_print_padding
+                                                        42   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  80015472-800154e7  vfprintf_l                        118   2  Code  RX  prinops.o (libc_rv32imac_balanced.a)
+  800154e8-80016133  __SEGGER_RTL_vfprintf_short_float_long
+                                                     3 148   2  Code  RX  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  80016134-8001615b  __SEGGER_RTL_ascii_isctype
+                                                        40   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8001615c-8001616b  __SEGGER_RTL_ascii_tolower
+                                                        16   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  8001616c-80016193  __SEGGER_RTL_ascii_iswctype
+                                                        40   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  80016194-800161a3  __SEGGER_RTL_ascii_towlower
+                                                        16   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  800161a4-800161b7  __SEGGER_RTL_ascii_wctomb          20   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  800161b8-800161c3  __SEGGER_RTL_current_locale
+                                                        12   2  Code  RX  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  800161c4-80016233  __SEGGER_init_table__             112   4  Cnst  RO  [ Linker created ]
+  80016234-80016827  __SEGGER_init_data__            1 524   4  Cnst  RO  [ Linker created ]
+  80016828-8001683b  __SEGGER_init_zero                 20   2  Code  RX  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  8001683c-80016857  __SEGGER_init_copy                 28   2  Code  RX  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                       SYMBOL LIST                                       ***
+***                                                                                         ***
+***********************************************************************************************
+
+RAM function symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  board_can_isr              0x00000200         300      4  Init  Gb  tran_receTest.c.o
+  board_timer_isr            0x0000050C          54      4  Init  Gb  board.c.o
+  default_isr_48             0x00000308         160      4  Init  Gb  tran_receTest.c.o
+  default_isr_67             0x0000053E         160      4  Init  Gb  board.c.o
+  irq_handler_trap           0x000003AC         344      4  Init  Gb  trap.c.o
+
+RAM function symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x00000200  board_can_isr                     300      4  Init  Gb  tran_receTest.c.o
+  0x00000308  default_isr_48                    160      4  Init  Gb  tran_receTest.c.o
+  0x000003AC  irq_handler_trap                  344      4  Init  Gb  trap.c.o
+  0x0000050C  board_timer_isr                    54      4  Init  Gb  board.c.o
+  0x0000053E  default_isr_67                    160      4  Init  Gb  board.c.o
+
+RAM function symbols by descending size:
+
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  irq_handler_trap                  344      4  Init  Gb  trap.c.o
+  board_can_isr                     300      4  Init  Gb  tran_receTest.c.o
+  default_isr_48                    160      4  Init  Gb  tran_receTest.c.o
+  default_isr_67                    160      4  Init  Gb  board.c.o
+  board_timer_isr                    54      4  Init  Gb  board.c.o
+
+Function symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  __SEGGER_RTL_SIGNAL_SIG_DFL
+                             0x8000E57E           2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_SIGNAL_SIG_ERR
+                             0x8000EBCA           2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_SIGNAL_SIG_IGN
+                             0x8000E97E           2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_X_assert      0x8001483E         112      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_X_file_bufsize
+                             0x80014786          12      2  Code  Gb  hpm_debug_console.c.o
+  __SEGGER_RTL_X_file_stat   0x8001477A          12      2  Code  Gb  hpm_debug_console.c.o
+  __SEGGER_RTL_X_file_write  0x80014706         140      2  Code  Gb  hpm_debug_console.c.o
+  __SEGGER_RTL_ascii_isctype
+                             0x80016134          44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_iswctype
+                             0x8001616C          44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_mbtowc  0x80011EAE          42      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_tolower
+                             0x8001615C          16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_toupper
+                             0x80011E92          14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_towlower
+                             0x80016194          16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_towupper
+                             0x80011EA0          14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_wctomb  0x800161A4          20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_current_locale
+                             0x800161B8          20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_isinf
+                             0x800113EA          14      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_isnan
+                             0x800113D8          18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_isnormal
+                             0x800113F8          18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_signbit
+                             0x800150C4           4      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_init_heap     0x80011E80          22      2  Code  Wk  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  __SEGGER_RTL_init_prin_l   0x80011E00          38      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ldouble_to_double
+                             0x8001135E         122      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_pow10f        0x80011D72          98      2  Code  Gb  utilops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_pre_padding   0x80011DE6          30      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_prin_flush    0x80011DC4          34      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_print_padding
+                             0x80015448          48      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_putc          0x800153AC         160      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_puts_no_nl    0x80014792          44      2  Code  Lc  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_stream_write  0x800153A0          16      2  Code  Lc  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_vfprintf      0x800154E8       3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_vfprintf_short_float_long
+                             0x800154E8       3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_xltoa         0x80010E9A         106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_xtoa          0x80010E9A         106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  __SEGGER_init_copy         0x8001683C          28      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  __SEGGER_init_done         0x80003062                  2  Code  Gb  startup.s.o
+  __SEGGER_init_heap         0x80011E6C          26      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  __SEGGER_init_zero         0x80016828          20      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  __adddf3                   0x80014874         728      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __addsf3                   0x80010F6E         430      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __ashldi3                  0x80011470          38      2  Code  Gb  intasmops_rv.o (libc_rv32imac_balanced.a)
+  __divdf3                   0x80014E0C         448      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __divsf3                   0x80014D0C         260      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __eqsf2                    0x80014FCC          44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __fixunsdfsi               0x800111FC          50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __fixunssfdi               0x80014FF8          96      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __floatundisf              0x8001122E         170      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __floatunsidf              0x80015058          72      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __gesf2                    0x800111BE          62      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __gtsf2                    0x8001118C          50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __lesf2                    0x80011156          54      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __ltsf2                    0x8001111C          58      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __muldf3                   0x80014BFC         272      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __mulsf3                   0x80014B4C         176      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __nesf2                    0x80014FCC          44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __subsf3                   0x80010F66          14      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __truncdfsf2               0x800112D8         134      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __trunctfsf2               0x800150A0          44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __udivdi3                  0x80011496       1 074      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  __umoddi3                  0x800118AE       1 102      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  _clean_up                  0x80012312         172      2  Code  Wk  reset.c.o
+  _init                      0x800123D6           4      2  Code  Wk  reset.c.o
+  _init_ext_ram              0x80013004         260      2  Code  Gb  board.c.o
+  _start                     0x80003000         180      2  Code  Gb  startup.s.o
+  abort                      0x80014834          16      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  abs                        0x80011CE2          10      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  board_can_loopback_test_in_interrupt_mode
+                             0x800120B6         476      2  Code  Gb  can_test.c.o
+  board_get_led_gpio_off_level
+                             0x80012DCE          20      2  Code  Gb  board.c.o
+  board_init                 0x80012DDE          60      2  Code  Gb  board.c.o
+  board_init_can             0x80012F02          24      2  Code  Gb  board.c.o
+  board_init_can_clock       0x80012F14         288      2  Code  Gb  board.c.o
+  board_init_clock           0x8000FB4A         686      2  Code  Gb  board.c.o
+  board_init_console         0x80012CBE          96      2  Code  Gb  board.c.o
+  board_init_femc_clock      0x80012E0C          68      2  Code  Gb  board.c.o
+  board_init_led_pins        0x80012E44         112      2  Code  Gb  board.c.o
+  board_init_pmp             0x8000F932         590      2  Code  Gb  board.c.o
+  board_init_sdram_pins      0x80012DFE          20      2  Code  Gb  board.c.o
+  board_led_toggle           0x80012E8A         160      2  Code  Gb  board.c.o
+  board_print_banner         0x8000F7FE          94      2  Code  Gb  board.c.o
+  board_print_clock_freq     0x8000F6E2         474      2  Code  Gb  board.c.o
+  board_timer_create         0x8000F840         274      2  Code  Gb  board.c.o
+  board_turnoff_rgb_led      0x80012D0C         220      2  Code  Lc  board.c.o
+  can_calculate_bit_timing   0x8001422C         460      2  Code  Gb  hpm_can_drv.c.o
+  can_clear_error_interrupt_flags
+                             0x8000E4EA          54      2  Code  Lc  tran_receTest.c.o
+  can_clear_tx_rx_flags      0x8000DFE6          26      2  Code  Lc  tran_receTest.c.o
+  can_disable_error_irq      0x800140EC          60      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_filter         0x80010824          58      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_ptb_retransmission
+                             0x80014040          56      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_stb_retransmission
+                             0x80014078          56      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_tx_rx_irq      0x800140B0          60      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_can_fd_iso_mode
+                             0x80010792          62      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_error_irq       0x800107FA          42      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_self_ack        0x80010754          62      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_tx_rx_irq       0x800107D0          42      2  Code  Lc  hpm_can_drv.c.o
+  can_fill_tx_buffer         0x800143F2         104      2  Code  Lc  hpm_can_drv.c.o
+  can_get_data_words_from_dlc
+                             0x80010B66         114      2  Code  Lc  hpm_can_drv.c.o
+  can_get_default_config     0x800145BE         160      2  Code  Gb  hpm_can_drv.c.o
+  can_get_error_interrupt_flags
+                             0x80011EEC          28      2  Code  Lc  tran_receTest.c.o
+  can_get_tx_rx_flags        0x80011ED8          20      2  Code  Lc  tran_receTest.c.o
+  can_init                   0x80010BD4         850      2  Code  Gb  hpm_can_drv.c.o
+  can_read_received_message  0x800144C0         276      2  Code  Gb  hpm_can_drv.c.o
+  can_reset                  0x80014008          56      2  Code  Lc  hpm_can_drv.c.o
+  can_select_tx_buffer_priority_mode
+                             0x80010716          62      2  Code  Lc  hpm_can_drv.c.o
+  can_send_message_nonblocking
+                             0x80014456         112      2  Code  Gb  hpm_can_drv.c.o
+  can_set_bit_timing         0x8001095A         230      2  Code  Gb  hpm_can_drv.c.o
+  can_set_fast_speed_timing  0x80014150          84      2  Code  Lc  hpm_can_drv.c.o
+  can_set_filter             0x80010A3C         298      2  Code  Gb  hpm_can_drv.c.o
+  can_set_node_mode          0x800106B4          98      2  Code  Lc  hpm_can_drv.c.o
+  can_set_slow_speed_timing  0x8001085E          86      2  Code  Lc  hpm_can_drv.c.o
+  can_set_transmitter_delay_compensation
+                             0x80014128          40      2  Code  Lc  hpm_can_drv.c.o
+  clock_add_to_group         0x8000F46A          62      2  Code  Gb  hpm_clock_drv.c.o
+  clock_connect_group_to_cpu
+                             0x800127AA          44      2  Code  Gb  hpm_clock_drv.c.o
+  clock_get_frequency        0x8000F25E         262      2  Code  Gb  hpm_clock_drv.c.o
+  clock_set_source_divider   0x8000F390         226      2  Code  Gb  hpm_clock_drv.c.o
+  clock_update_core_clock    0x8000F4A4          62      2  Code  Gb  hpm_clock_drv.c.o
+  console_init               0x800146A6         108      2  Code  Gb  hpm_debug_console.c.o
+  core_local_mem_to_sys_address
+                             0x80012286          96      2  Code  Lc  multicore_common.c.o
+  enable_plic_feature        0x8001240E          44      2  Code  Gb  system.c.o
+  exception_handler          0x800123E2          44      2  Code  Wk  trap.c.o
+  exit                       0x8000307C           2      2  Code  Gb  startup.s.o
+  femc_config_delay_cell     0x8001358C          96      2  Code  Lc  hpm_femc_drv.c.o
+  femc_config_sdram          0x8001374C         984      2  Code  Gb  hpm_femc_drv.c.o
+  femc_convert_actual_size_to_memory_size
+                             0x80010062          82      2  Code  Lc  hpm_femc_drv.c.o
+  femc_convert_burst_len     0x800136EC          96      2  Code  Lc  hpm_femc_drv.c.o
+  femc_default_config        0x8000FEBE         134      2  Code  Gb  hpm_femc_drv.c.o
+  femc_disable               0x8000FDEA          34      2  Code  Lc  hpm_femc_drv.c.o
+  femc_enable                0x8000FDD4          22      2  Code  Lc  hpm_femc_drv.c.o
+  femc_get_typical_sdram_config
+                             0x80013648         164      2  Code  Gb  hpm_femc_drv.c.o
+  femc_init                  0x8000FF44         302      2  Code  Gb  hpm_femc_drv.c.o
+  femc_ip_cmd_done           0x800135EC          92      2  Code  Lc  hpm_femc_drv.c.o
+  femc_is_write_cmd          0x8000FE1E          18      2  Code  Lc  hpm_femc_drv.c.o
+  femc_issue_ip_cmd          0x8000FE30         158      2  Code  Gb  hpm_femc_drv.c.o
+  femc_make_cmd              0x8000FE0C          18      2  Code  Lc  hpm_femc_drv.c.o
+  femc_sw_reset              0x80013570          28      2  Code  Lc  hpm_femc_drv.c.o
+  find_optimal_prescaler     0x800141A4         136      2  Code  Lc  hpm_can_drv.c.o
+  floorf                     0x8001140A         106      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  fmodf                      0x80015138         260      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  frexpf                     0x8001510C          44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  fwrite                     0x80010F20          78      2  Code  Wk  fileops.o (libc_rv32imac_balanced.a)
+  get_available_buffer_item  0x80011F9A         148      2  Code  Gb  tran_receTest.c.o
+  get_frequency_for_i2s_or_adc
+                             0x80012682         224      2  Code  Lc  hpm_clock_drv.c.o
+  get_frequency_for_ip_in_common_group
+                             0x8000F322         114      2  Code  Lc  hpm_clock_drv.c.o
+  get_frequency_for_pwdg     0x80012786          36      2  Code  Lc  hpm_clock_drv.c.o
+  get_frequency_for_source   0x80012586         300      2  Code  Gb  hpm_clock_drv.c.o
+  get_frequency_for_wdg      0x80012756          56      2  Code  Lc  hpm_clock_drv.c.o
+  gpio_read_pin              0x80012C6E          52      2  Code  Lc  board.c.o
+  gpio_set_pin_output_with_initial
+                             0x800103E4         110      2  Code  Gb  hpm_gpio_drv.c.o
+  gpio_write_port            0x80012CA2          28      2  Code  Lc  board.c.o
+  gptmr_channel_config       0x800104C4         322      2  Code  Gb  hpm_gptmr_drv.c.o
+  gptmr_channel_get_default_config
+                             0x80010452         114      2  Code  Gb  hpm_gptmr_drv.c.o
+  gptmr_check_status         0x80012C0A          36      2  Code  Lc  board.c.o
+  gptmr_clear_status         0x80012C2E          20      2  Code  Lc  board.c.o
+  gptmr_enable_irq           0x80012BEE          28      2  Code  Lc  board.c.o
+  gptmr_start_counter        0x80012C42          44      2  Code  Lc  board.c.o
+  init_can_pins              0x80012B7E          40      2  Code  Gb  pinmux.c.o
+  init_femc_pins             0x8001292A         596      2  Code  Gb  pinmux.c.o
+  init_led_pins_as_gpio      0x80012BA6          28      2  Code  Gb  pinmux.c.o
+  init_uart_pins             0x800127EE         316      2  Code  Gb  pinmux.c.o
+  is_can_bit_timing_param_valid
+                             0x800108B4         166      2  Code  Lc  hpm_can_drv.c.o
+  itoa                       0x80010F04          34      2  Code  Wk  convops.o (libc_rv32imac_balanced.a)
+  l1c_dc_enable              0x8000F52A          58      2  Code  Gb  hpm_l1c_drv.c.o
+  l1c_dc_enable_writearound  0x8000F5E4          10      2  Code  Gb  hpm_l1c_drv.c.o
+  l1c_dc_flush               0x8000F58C         102      2  Code  Gb  hpm_l1c_drv.c.o
+  l1c_dc_invalidate_all      0x800127D6          24      2  Code  Gb  hpm_l1c_drv.c.o
+  l1c_ic_enable              0x8000F55E          46      2  Code  Gb  hpm_l1c_drv.c.o
+  l1c_op                     0x8000F4D8          82      2  Code  Lc  hpm_l1c_drv.c.o
+  ldexpf                     0x800150C8          68      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  ldexpf.localalias          0x800150C8          68      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  main                       0x8000E53E          94      2  Code  Gb  tran_receTest.c.o
+  mchtmr_isr                 0x800123DA           4      2  Code  Wk  trap.c.o
+  memcpy                     0x80011CEC         134      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  memset                     0x80015238         104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  multicore_release_cpu      0x8000E87A         310      2  Code  Gb  multicore_common.c.o
+  ns2cycle                   0x800100B4          54      2  Code  Lc  hpm_femc_drv.c.o
+  pcfg_dcdc_set_voltage      0x8001465E          72      2  Code  Gb  hpm_pcfg_drv.c.o
+  pcfg_dcdc_switch_to_dcm_mode
+                             0x8000F614         210      2  Code  Lc  board.c.o
+  pllctl_get_div             0x8000F1F4         106      2  Code  Lc  hpm_clock_drv.c.o
+  pllctl_get_pll_freq_in_hz  0x80013E98         400      2  Code  Gb  hpm_pllctl_drv.c.o
+  pllctl_init_int_pll_with_freq
+                             0x80013C38         636      2  Code  Gb  hpm_pllctl_drv.c.o
+  pllctl_pll_is_enabled      0x80013BE4          44      2  Code  Lc  hpm_pllctl_drv.c.o
+  pllctl_pll_is_locked       0x80013C10          40      2  Code  Lc  hpm_pllctl_drv.c.o
+  pllctl_pll_powerdown       0x80013B98          76      2  Code  Lc  hpm_pllctl_drv.c.o
+  pllctl_pll_poweron         0x80010606         174      2  Code  Lc  hpm_pllctl_drv.c.o
+  pllctl_xtal_set_rampup_time
+                             0x8000F5EE          38      2  Code  Lc  board.c.o
+  pmp_config                 0x80010312         242      2  Code  Gb  hpm_pmp_drv.c.o
+  printf                     0x80011E48          46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  raise                      0x800147DC         108      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  ram_buffer_block_init      0x80011F08         184      2  Code  Gb  tran_receTest.c.o
+  read_pma_cfg               0x800101FE         110      2  Code  Gb  hpm_pmp_drv.c.o
+  read_pmp_cfg               0x800100EA         110      2  Code  Gb  hpm_pmp_drv.c.o
+  reset_handler              0x800123BE          32      2  Code  Wk  reset.c.o
+  rom_sdp_memcpy             0x800122E6          44      2  Code  Lc  multicore_common.c.o
+  share_buffer_init          0x8000E58A          78      2  Code  Gb  share_buffer.c.o
+  share_buffer_item_init     0x8001225E          40      2  Code  Gb  share_buffer.c.o
+  signal                     0x800147B0          52      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  start                      0x80003076                  2  Code  Gb  startup.s.o
+  strlen                     0x800152A0         104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  strnlen                    0x80015308         152      2  Code  Wk  strops.o (libc_rv32imac_balanced.a)
+  swi_isr                    0x800123DE           4      2  Code  Wk  trap.c.o
+  syscall_handler            0x8000E982          18      2  Code  Wk  trap.c.o
+  sysctl_clock_set_preset    0x80012BC2          44      2  Code  Lc  board.c.o
+  sysctl_clock_target_is_busy
+                             0x8000EA76          46      2  Code  Lc  hpm_sysctl_drv.c.o
+  sysctl_config_clock        0x8000EB26         174      2  Code  Gb  hpm_sysctl_drv.c.o
+  sysctl_enable_group_resource
+                             0x8001245E         304      2  Code  Gb  hpm_sysctl_drv.c.o
+  sysctl_is_cpu_released     0x8000E646          42      2  Code  Lc  multicore_common.c.o
+  sysctl_release_cpu         0x8000E5DA          50      2  Code  Lc  multicore_common.c.o
+  sysctl_resource_target_is_busy
+                             0x8000EA3E          42      2  Code  Lc  hpm_sysctl_drv.c.o
+  sysctl_set_cpu_entry       0x8000EAAE         114      2  Code  Gb  hpm_sysctl_drv.c.o
+  sysctl_valid_cpu_index     0x8001243A          36      2  Code  Lc  hpm_sysctl_drv.c.o
+  system_init                0x8000E9C6          94      2  Code  Wk  system.c.o
+  uart_calculate_baudrate    0x80013124         676      2  Code  Lc  hpm_uart_drv.c.o
+  uart_default_config        0x8000FD30          86      2  Code  Gb  hpm_uart_drv.c.o
+  uart_flush                 0x80013530          64      2  Code  Gb  hpm_uart_drv.c.o
+  uart_init                  0x800133B4         396      2  Code  Gb  hpm_uart_drv.c.o
+  uart_modem_config          0x800130E8          60      2  Code  Lc  hpm_uart_drv.c.o
+  uart_send_byte             0x8000FD86          78      2  Code  Gb  hpm_uart_drv.c.o
+  vfprintf                   0x80011E22          46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  vfprintf_l                 0x80015472         132      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  write_can_data_to_shared_buffer
+                             0x8001202E         160      2  Code  Gb  tran_receTest.c.o
+  write_pma_addr             0x8001026C         170      2  Code  Gb  hpm_pmp_drv.c.o
+  write_pma_cfg              0x80013B3C          92      2  Code  Gb  hpm_pmp_drv.c.o
+  write_pmp_addr             0x80010158         170      2  Code  Gb  hpm_pmp_drv.c.o
+  write_pmp_cfg              0x80013AE0          92      2  Code  Gb  hpm_pmp_drv.c.o
+
+Function symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x80003000  _start                            180      2  Code  Gb  startup.s.o
+  0x80003062  __SEGGER_init_done                         2  Code  Gb  startup.s.o
+  0x80003076  start                                      2  Code  Gb  startup.s.o
+  0x8000307C  exit                                2      2  Code  Gb  startup.s.o
+  0x8000DFE6  can_clear_tx_rx_flags              26      2  Code  Lc  tran_receTest.c.o
+  0x8000E4EA  can_clear_error_interrupt_flags
+                                                 54      2  Code  Lc  tran_receTest.c.o
+  0x8000E53E  main                               94      2  Code  Gb  tran_receTest.c.o
+  0x8000E57E  __SEGGER_RTL_SIGNAL_SIG_DFL
+                                                  2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  0x8000E58A  share_buffer_init                  78      2  Code  Gb  share_buffer.c.o
+  0x8000E5DA  sysctl_release_cpu                 50      2  Code  Lc  multicore_common.c.o
+  0x8000E646  sysctl_is_cpu_released             42      2  Code  Lc  multicore_common.c.o
+  0x8000E87A  multicore_release_cpu             310      2  Code  Gb  multicore_common.c.o
+  0x8000E97E  __SEGGER_RTL_SIGNAL_SIG_IGN
+                                                  2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  0x8000E982  syscall_handler                    18      2  Code  Wk  trap.c.o
+  0x8000E9C6  system_init                        94      2  Code  Wk  system.c.o
+  0x8000EA3E  sysctl_resource_target_is_busy
+                                                 42      2  Code  Lc  hpm_sysctl_drv.c.o
+  0x8000EA76  sysctl_clock_target_is_busy
+                                                 46      2  Code  Lc  hpm_sysctl_drv.c.o
+  0x8000EAAE  sysctl_set_cpu_entry              114      2  Code  Gb  hpm_sysctl_drv.c.o
+  0x8000EB26  sysctl_config_clock               174      2  Code  Gb  hpm_sysctl_drv.c.o
+  0x8000EBCA  __SEGGER_RTL_SIGNAL_SIG_ERR
+                                                  2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  0x8000F1F4  pllctl_get_div                    106      2  Code  Lc  hpm_clock_drv.c.o
+  0x8000F25E  clock_get_frequency               262      2  Code  Gb  hpm_clock_drv.c.o
+  0x8000F322  get_frequency_for_ip_in_common_group
+                                                114      2  Code  Lc  hpm_clock_drv.c.o
+  0x8000F390  clock_set_source_divider          226      2  Code  Gb  hpm_clock_drv.c.o
+  0x8000F46A  clock_add_to_group                 62      2  Code  Gb  hpm_clock_drv.c.o
+  0x8000F4A4  clock_update_core_clock            62      2  Code  Gb  hpm_clock_drv.c.o
+  0x8000F4D8  l1c_op                             82      2  Code  Lc  hpm_l1c_drv.c.o
+  0x8000F52A  l1c_dc_enable                      58      2  Code  Gb  hpm_l1c_drv.c.o
+  0x8000F55E  l1c_ic_enable                      46      2  Code  Gb  hpm_l1c_drv.c.o
+  0x8000F58C  l1c_dc_flush                      102      2  Code  Gb  hpm_l1c_drv.c.o
+  0x8000F5E4  l1c_dc_enable_writearound          10      2  Code  Gb  hpm_l1c_drv.c.o
+  0x8000F5EE  pllctl_xtal_set_rampup_time
+                                                 38      2  Code  Lc  board.c.o
+  0x8000F614  pcfg_dcdc_switch_to_dcm_mode
+                                                210      2  Code  Lc  board.c.o
+  0x8000F6E2  board_print_clock_freq            474      2  Code  Gb  board.c.o
+  0x8000F7FE  board_print_banner                 94      2  Code  Gb  board.c.o
+  0x8000F840  board_timer_create                274      2  Code  Gb  board.c.o
+  0x8000F932  board_init_pmp                    590      2  Code  Gb  board.c.o
+  0x8000FB4A  board_init_clock                  686      2  Code  Gb  board.c.o
+  0x8000FD30  uart_default_config                86      2  Code  Gb  hpm_uart_drv.c.o
+  0x8000FD86  uart_send_byte                     78      2  Code  Gb  hpm_uart_drv.c.o
+  0x8000FDD4  femc_enable                        22      2  Code  Lc  hpm_femc_drv.c.o
+  0x8000FDEA  femc_disable                       34      2  Code  Lc  hpm_femc_drv.c.o
+  0x8000FE0C  femc_make_cmd                      18      2  Code  Lc  hpm_femc_drv.c.o
+  0x8000FE1E  femc_is_write_cmd                  18      2  Code  Lc  hpm_femc_drv.c.o
+  0x8000FE30  femc_issue_ip_cmd                 158      2  Code  Gb  hpm_femc_drv.c.o
+  0x8000FEBE  femc_default_config               134      2  Code  Gb  hpm_femc_drv.c.o
+  0x8000FF44  femc_init                         302      2  Code  Gb  hpm_femc_drv.c.o
+  0x80010062  femc_convert_actual_size_to_memory_size
+                                                 82      2  Code  Lc  hpm_femc_drv.c.o
+  0x800100B4  ns2cycle                           54      2  Code  Lc  hpm_femc_drv.c.o
+  0x800100EA  read_pmp_cfg                      110      2  Code  Gb  hpm_pmp_drv.c.o
+  0x80010158  write_pmp_addr                    170      2  Code  Gb  hpm_pmp_drv.c.o
+  0x800101FE  read_pma_cfg                      110      2  Code  Gb  hpm_pmp_drv.c.o
+  0x8001026C  write_pma_addr                    170      2  Code  Gb  hpm_pmp_drv.c.o
+  0x80010312  pmp_config                        242      2  Code  Gb  hpm_pmp_drv.c.o
+  0x800103E4  gpio_set_pin_output_with_initial
+                                                110      2  Code  Gb  hpm_gpio_drv.c.o
+  0x80010452  gptmr_channel_get_default_config
+                                                114      2  Code  Gb  hpm_gptmr_drv.c.o
+  0x800104C4  gptmr_channel_config              322      2  Code  Gb  hpm_gptmr_drv.c.o
+  0x80010606  pllctl_pll_poweron                174      2  Code  Lc  hpm_pllctl_drv.c.o
+  0x800106B4  can_set_node_mode                  98      2  Code  Lc  hpm_can_drv.c.o
+  0x80010716  can_select_tx_buffer_priority_mode
+                                                 62      2  Code  Lc  hpm_can_drv.c.o
+  0x80010754  can_enable_self_ack                62      2  Code  Lc  hpm_can_drv.c.o
+  0x80010792  can_enable_can_fd_iso_mode
+                                                 62      2  Code  Lc  hpm_can_drv.c.o
+  0x800107D0  can_enable_tx_rx_irq               42      2  Code  Lc  hpm_can_drv.c.o
+  0x800107FA  can_enable_error_irq               42      2  Code  Lc  hpm_can_drv.c.o
+  0x80010824  can_disable_filter                 58      2  Code  Lc  hpm_can_drv.c.o
+  0x8001085E  can_set_slow_speed_timing          86      2  Code  Lc  hpm_can_drv.c.o
+  0x800108B4  is_can_bit_timing_param_valid
+                                                166      2  Code  Lc  hpm_can_drv.c.o
+  0x8001095A  can_set_bit_timing                230      2  Code  Gb  hpm_can_drv.c.o
+  0x80010A3C  can_set_filter                    298      2  Code  Gb  hpm_can_drv.c.o
+  0x80010B66  can_get_data_words_from_dlc
+                                                114      2  Code  Lc  hpm_can_drv.c.o
+  0x80010BD4  can_init                          850      2  Code  Gb  hpm_can_drv.c.o
+  0x80010E9A  __SEGGER_RTL_xtoa                 106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  0x80010E9A  __SEGGER_RTL_xltoa                106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  0x80010F04  itoa                               34      2  Code  Wk  convops.o (libc_rv32imac_balanced.a)
+  0x80010F20  fwrite                             78      2  Code  Wk  fileops.o (libc_rv32imac_balanced.a)
+  0x80010F66  __subsf3                           14      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80010F6E  __addsf3                          430      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x8001111C  __ltsf2                            58      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80011156  __lesf2                            54      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x8001118C  __gtsf2                            50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x800111BE  __gesf2                            62      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x800111FC  __fixunsdfsi                       50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x8001122E  __floatundisf                     170      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x800112D8  __truncdfsf2                      134      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x8001135E  __SEGGER_RTL_ldouble_to_double
+                                                122      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  0x800113D8  __SEGGER_RTL_float32_isnan
+                                                 18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x800113EA  __SEGGER_RTL_float32_isinf
+                                                 14      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x800113F8  __SEGGER_RTL_float32_isnormal
+                                                 18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x8001140A  floorf                            106      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x80011470  __ashldi3                          38      2  Code  Gb  intasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80011496  __udivdi3                       1 074      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  0x800118AE  __umoddi3                       1 102      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  0x80011CE2  abs                                10      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  0x80011CEC  memcpy                            134      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80011D72  __SEGGER_RTL_pow10f                98      2  Code  Gb  utilops.o (libc_rv32imac_balanced.a)
+  0x80011DC4  __SEGGER_RTL_prin_flush            34      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80011DE6  __SEGGER_RTL_pre_padding           30      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80011E00  __SEGGER_RTL_init_prin_l           38      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80011E22  vfprintf                           46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  0x80011E48  printf                             46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  0x80011E6C  __SEGGER_init_heap                 26      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  0x80011E80  __SEGGER_RTL_init_heap             22      2  Code  Wk  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  0x80011E92  __SEGGER_RTL_ascii_toupper
+                                                 14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x80011EA0  __SEGGER_RTL_ascii_towupper
+                                                 14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x80011EAE  __SEGGER_RTL_ascii_mbtowc          42      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x80011ED8  can_get_tx_rx_flags                20      2  Code  Lc  tran_receTest.c.o
+  0x80011EEC  can_get_error_interrupt_flags
+                                                 28      2  Code  Lc  tran_receTest.c.o
+  0x80011F08  ram_buffer_block_init             184      2  Code  Gb  tran_receTest.c.o
+  0x80011F9A  get_available_buffer_item         148      2  Code  Gb  tran_receTest.c.o
+  0x8001202E  write_can_data_to_shared_buffer
+                                                160      2  Code  Gb  tran_receTest.c.o
+  0x800120B6  board_can_loopback_test_in_interrupt_mode
+                                                476      2  Code  Gb  can_test.c.o
+  0x8001225E  share_buffer_item_init             40      2  Code  Gb  share_buffer.c.o
+  0x80012286  core_local_mem_to_sys_address
+                                                 96      2  Code  Lc  multicore_common.c.o
+  0x800122E6  rom_sdp_memcpy                     44      2  Code  Lc  multicore_common.c.o
+  0x80012312  _clean_up                         172      2  Code  Wk  reset.c.o
+  0x800123BE  reset_handler                      32      2  Code  Wk  reset.c.o
+  0x800123D6  _init                               4      2  Code  Wk  reset.c.o
+  0x800123DA  mchtmr_isr                          4      2  Code  Wk  trap.c.o
+  0x800123DE  swi_isr                             4      2  Code  Wk  trap.c.o
+  0x800123E2  exception_handler                  44      2  Code  Wk  trap.c.o
+  0x8001240E  enable_plic_feature                44      2  Code  Gb  system.c.o
+  0x8001243A  sysctl_valid_cpu_index             36      2  Code  Lc  hpm_sysctl_drv.c.o
+  0x8001245E  sysctl_enable_group_resource
+                                                304      2  Code  Gb  hpm_sysctl_drv.c.o
+  0x80012586  get_frequency_for_source          300      2  Code  Gb  hpm_clock_drv.c.o
+  0x80012682  get_frequency_for_i2s_or_adc
+                                                224      2  Code  Lc  hpm_clock_drv.c.o
+  0x80012756  get_frequency_for_wdg              56      2  Code  Lc  hpm_clock_drv.c.o
+  0x80012786  get_frequency_for_pwdg             36      2  Code  Lc  hpm_clock_drv.c.o
+  0x800127AA  clock_connect_group_to_cpu
+                                                 44      2  Code  Gb  hpm_clock_drv.c.o
+  0x800127D6  l1c_dc_invalidate_all              24      2  Code  Gb  hpm_l1c_drv.c.o
+  0x800127EE  init_uart_pins                    316      2  Code  Gb  pinmux.c.o
+  0x8001292A  init_femc_pins                    596      2  Code  Gb  pinmux.c.o
+  0x80012B7E  init_can_pins                      40      2  Code  Gb  pinmux.c.o
+  0x80012BA6  init_led_pins_as_gpio              28      2  Code  Gb  pinmux.c.o
+  0x80012BC2  sysctl_clock_set_preset            44      2  Code  Lc  board.c.o
+  0x80012BEE  gptmr_enable_irq                   28      2  Code  Lc  board.c.o
+  0x80012C0A  gptmr_check_status                 36      2  Code  Lc  board.c.o
+  0x80012C2E  gptmr_clear_status                 20      2  Code  Lc  board.c.o
+  0x80012C42  gptmr_start_counter                44      2  Code  Lc  board.c.o
+  0x80012C6E  gpio_read_pin                      52      2  Code  Lc  board.c.o
+  0x80012CA2  gpio_write_port                    28      2  Code  Lc  board.c.o
+  0x80012CBE  board_init_console                 96      2  Code  Gb  board.c.o
+  0x80012D0C  board_turnoff_rgb_led             220      2  Code  Lc  board.c.o
+  0x80012DCE  board_get_led_gpio_off_level
+                                                 20      2  Code  Gb  board.c.o
+  0x80012DDE  board_init                         60      2  Code  Gb  board.c.o
+  0x80012DFE  board_init_sdram_pins              20      2  Code  Gb  board.c.o
+  0x80012E0C  board_init_femc_clock              68      2  Code  Gb  board.c.o
+  0x80012E44  board_init_led_pins               112      2  Code  Gb  board.c.o
+  0x80012E8A  board_led_toggle                  160      2  Code  Gb  board.c.o
+  0x80012F02  board_init_can                     24      2  Code  Gb  board.c.o
+  0x80012F14  board_init_can_clock              288      2  Code  Gb  board.c.o
+  0x80013004  _init_ext_ram                     260      2  Code  Gb  board.c.o
+  0x800130E8  uart_modem_config                  60      2  Code  Lc  hpm_uart_drv.c.o
+  0x80013124  uart_calculate_baudrate           676      2  Code  Lc  hpm_uart_drv.c.o
+  0x800133B4  uart_init                         396      2  Code  Gb  hpm_uart_drv.c.o
+  0x80013530  uart_flush                         64      2  Code  Gb  hpm_uart_drv.c.o
+  0x80013570  femc_sw_reset                      28      2  Code  Lc  hpm_femc_drv.c.o
+  0x8001358C  femc_config_delay_cell             96      2  Code  Lc  hpm_femc_drv.c.o
+  0x800135EC  femc_ip_cmd_done                   92      2  Code  Lc  hpm_femc_drv.c.o
+  0x80013648  femc_get_typical_sdram_config
+                                                164      2  Code  Gb  hpm_femc_drv.c.o
+  0x800136EC  femc_convert_burst_len             96      2  Code  Lc  hpm_femc_drv.c.o
+  0x8001374C  femc_config_sdram                 984      2  Code  Gb  hpm_femc_drv.c.o
+  0x80013AE0  write_pmp_cfg                      92      2  Code  Gb  hpm_pmp_drv.c.o
+  0x80013B3C  write_pma_cfg                      92      2  Code  Gb  hpm_pmp_drv.c.o
+  0x80013B98  pllctl_pll_powerdown               76      2  Code  Lc  hpm_pllctl_drv.c.o
+  0x80013BE4  pllctl_pll_is_enabled              44      2  Code  Lc  hpm_pllctl_drv.c.o
+  0x80013C10  pllctl_pll_is_locked               40      2  Code  Lc  hpm_pllctl_drv.c.o
+  0x80013C38  pllctl_init_int_pll_with_freq
+                                                636      2  Code  Gb  hpm_pllctl_drv.c.o
+  0x80013E98  pllctl_get_pll_freq_in_hz         400      2  Code  Gb  hpm_pllctl_drv.c.o
+  0x80014008  can_reset                          56      2  Code  Lc  hpm_can_drv.c.o
+  0x80014040  can_disable_ptb_retransmission
+                                                 56      2  Code  Lc  hpm_can_drv.c.o
+  0x80014078  can_disable_stb_retransmission
+                                                 56      2  Code  Lc  hpm_can_drv.c.o
+  0x800140B0  can_disable_tx_rx_irq              60      2  Code  Lc  hpm_can_drv.c.o
+  0x800140EC  can_disable_error_irq              60      2  Code  Lc  hpm_can_drv.c.o
+  0x80014128  can_set_transmitter_delay_compensation
+                                                 40      2  Code  Lc  hpm_can_drv.c.o
+  0x80014150  can_set_fast_speed_timing          84      2  Code  Lc  hpm_can_drv.c.o
+  0x800141A4  find_optimal_prescaler            136      2  Code  Lc  hpm_can_drv.c.o
+  0x8001422C  can_calculate_bit_timing          460      2  Code  Gb  hpm_can_drv.c.o
+  0x800143F2  can_fill_tx_buffer                104      2  Code  Lc  hpm_can_drv.c.o
+  0x80014456  can_send_message_nonblocking
+                                                112      2  Code  Gb  hpm_can_drv.c.o
+  0x800144C0  can_read_received_message         276      2  Code  Gb  hpm_can_drv.c.o
+  0x800145BE  can_get_default_config            160      2  Code  Gb  hpm_can_drv.c.o
+  0x8001465E  pcfg_dcdc_set_voltage              72      2  Code  Gb  hpm_pcfg_drv.c.o
+  0x800146A6  console_init                      108      2  Code  Gb  hpm_debug_console.c.o
+  0x80014706  __SEGGER_RTL_X_file_write         140      2  Code  Gb  hpm_debug_console.c.o
+  0x8001477A  __SEGGER_RTL_X_file_stat           12      2  Code  Gb  hpm_debug_console.c.o
+  0x80014786  __SEGGER_RTL_X_file_bufsize
+                                                 12      2  Code  Gb  hpm_debug_console.c.o
+  0x80014792  __SEGGER_RTL_puts_no_nl            44      2  Code  Lc  execops.o (libc_rv32imac_balanced.a)
+  0x800147B0  signal                             52      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  0x800147DC  raise                             108      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  0x80014834  abort                              16      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  0x8001483E  __SEGGER_RTL_X_assert             112      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  0x80014874  __adddf3                          728      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014B4C  __mulsf3                          176      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014BFC  __muldf3                          272      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014D0C  __divsf3                          260      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014E0C  __divdf3                          448      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014FCC  __nesf2                            44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014FCC  __eqsf2                            44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80014FF8  __fixunssfdi                       96      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80015058  __floatunsidf                      72      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x800150A0  __trunctfsf2                       44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x800150C4  __SEGGER_RTL_float32_signbit
+                                                  4      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x800150C8  ldexpf.localalias                  68      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  0x800150C8  ldexpf                             68      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x8001510C  frexpf                             44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x80015138  fmodf                             260      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  0x80015238  memset                            104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  0x800152A0  strlen                            104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  0x80015308  strnlen                           152      2  Code  Wk  strops.o (libc_rv32imac_balanced.a)
+  0x800153A0  __SEGGER_RTL_stream_write          16      2  Code  Lc  prinops.o (libc_rv32imac_balanced.a)
+  0x800153AC  __SEGGER_RTL_putc                 160      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80015448  __SEGGER_RTL_print_padding
+                                                 48      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80015472  vfprintf_l                        132      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  0x800154E8  __SEGGER_RTL_vfprintf_short_float_long
+                                              3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  0x800154E8  __SEGGER_RTL_vfprintf           3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  0x80016134  __SEGGER_RTL_ascii_isctype
+                                                 44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8001615C  __SEGGER_RTL_ascii_tolower
+                                                 16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8001616C  __SEGGER_RTL_ascii_iswctype
+                                                 44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x80016194  __SEGGER_RTL_ascii_towlower
+                                                 16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x800161A4  __SEGGER_RTL_ascii_wctomb          20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x800161B8  __SEGGER_RTL_current_locale
+                                                 20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x80016828  __SEGGER_init_zero                 20      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  0x8001683C  __SEGGER_init_copy                 28      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+
+Function symbols by descending size:
+
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  __SEGGER_RTL_vfprintf           3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_vfprintf_short_float_long
+                                  3 600      2  Code  Gb  __SEGGER_RTL_vfprintf_short_float_long.o (libc_rv32imac_balanced.a)
+  __umoddi3                       1 102      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  __udivdi3                       1 074      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  femc_config_sdram                 984      2  Code  Gb  hpm_femc_drv.c.o
+  can_init                          850      2  Code  Gb  hpm_can_drv.c.o
+  __adddf3                          728      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  board_init_clock                  686      2  Code  Gb  board.c.o
+  uart_calculate_baudrate           676      2  Code  Lc  hpm_uart_drv.c.o
+  pllctl_init_int_pll_with_freq
+                                    636      2  Code  Gb  hpm_pllctl_drv.c.o
+  init_femc_pins                    596      2  Code  Gb  pinmux.c.o
+  board_init_pmp                    590      2  Code  Gb  board.c.o
+  board_can_loopback_test_in_interrupt_mode
+                                    476      2  Code  Gb  can_test.c.o
+  board_print_clock_freq            474      2  Code  Gb  board.c.o
+  can_calculate_bit_timing          460      2  Code  Gb  hpm_can_drv.c.o
+  __divdf3                          448      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __addsf3                          430      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  pllctl_get_pll_freq_in_hz         400      2  Code  Gb  hpm_pllctl_drv.c.o
+  uart_init                         396      2  Code  Gb  hpm_uart_drv.c.o
+  gptmr_channel_config              322      2  Code  Gb  hpm_gptmr_drv.c.o
+  init_uart_pins                    316      2  Code  Gb  pinmux.c.o
+  multicore_release_cpu             310      2  Code  Gb  multicore_common.c.o
+  sysctl_enable_group_resource
+                                    304      2  Code  Gb  hpm_sysctl_drv.c.o
+  femc_init                         302      2  Code  Gb  hpm_femc_drv.c.o
+  get_frequency_for_source          300      2  Code  Gb  hpm_clock_drv.c.o
+  can_set_filter                    298      2  Code  Gb  hpm_can_drv.c.o
+  board_init_can_clock              288      2  Code  Gb  board.c.o
+  can_read_received_message         276      2  Code  Gb  hpm_can_drv.c.o
+  board_timer_create                274      2  Code  Gb  board.c.o
+  __muldf3                          272      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  clock_get_frequency               262      2  Code  Gb  hpm_clock_drv.c.o
+  __divsf3                          260      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  _init_ext_ram                     260      2  Code  Gb  board.c.o
+  fmodf                             260      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  pmp_config                        242      2  Code  Gb  hpm_pmp_drv.c.o
+  can_set_bit_timing                230      2  Code  Gb  hpm_can_drv.c.o
+  clock_set_source_divider          226      2  Code  Gb  hpm_clock_drv.c.o
+  get_frequency_for_i2s_or_adc
+                                    224      2  Code  Lc  hpm_clock_drv.c.o
+  board_turnoff_rgb_led             220      2  Code  Lc  board.c.o
+  pcfg_dcdc_switch_to_dcm_mode
+                                    210      2  Code  Lc  board.c.o
+  ram_buffer_block_init             184      2  Code  Gb  tran_receTest.c.o
+  _start                            180      2  Code  Gb  startup.s.o
+  __mulsf3                          176      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  pllctl_pll_poweron                174      2  Code  Lc  hpm_pllctl_drv.c.o
+  sysctl_config_clock               174      2  Code  Gb  hpm_sysctl_drv.c.o
+  _clean_up                         172      2  Code  Wk  reset.c.o
+  __floatundisf                     170      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  write_pma_addr                    170      2  Code  Gb  hpm_pmp_drv.c.o
+  write_pmp_addr                    170      2  Code  Gb  hpm_pmp_drv.c.o
+  is_can_bit_timing_param_valid
+                                    166      2  Code  Lc  hpm_can_drv.c.o
+  femc_get_typical_sdram_config
+                                    164      2  Code  Gb  hpm_femc_drv.c.o
+  __SEGGER_RTL_putc                 160      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  board_led_toggle                  160      2  Code  Gb  board.c.o
+  can_get_default_config            160      2  Code  Gb  hpm_can_drv.c.o
+  write_can_data_to_shared_buffer
+                                    160      2  Code  Gb  tran_receTest.c.o
+  femc_issue_ip_cmd                 158      2  Code  Gb  hpm_femc_drv.c.o
+  strnlen                           152      2  Code  Wk  strops.o (libc_rv32imac_balanced.a)
+  get_available_buffer_item         148      2  Code  Gb  tran_receTest.c.o
+  __SEGGER_RTL_X_file_write         140      2  Code  Gb  hpm_debug_console.c.o
+  find_optimal_prescaler            136      2  Code  Lc  hpm_can_drv.c.o
+  __truncdfsf2                      134      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  femc_default_config               134      2  Code  Gb  hpm_femc_drv.c.o
+  memcpy                            134      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  vfprintf_l                        132      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ldouble_to_double
+                                    122      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  can_get_data_words_from_dlc
+                                    114      2  Code  Lc  hpm_can_drv.c.o
+  get_frequency_for_ip_in_common_group
+                                    114      2  Code  Lc  hpm_clock_drv.c.o
+  gptmr_channel_get_default_config
+                                    114      2  Code  Gb  hpm_gptmr_drv.c.o
+  sysctl_set_cpu_entry              114      2  Code  Gb  hpm_sysctl_drv.c.o
+  __SEGGER_RTL_X_assert             112      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  board_init_led_pins               112      2  Code  Gb  board.c.o
+  can_send_message_nonblocking
+                                    112      2  Code  Gb  hpm_can_drv.c.o
+  gpio_set_pin_output_with_initial
+                                    110      2  Code  Gb  hpm_gpio_drv.c.o
+  read_pma_cfg                      110      2  Code  Gb  hpm_pmp_drv.c.o
+  read_pmp_cfg                      110      2  Code  Gb  hpm_pmp_drv.c.o
+  console_init                      108      2  Code  Gb  hpm_debug_console.c.o
+  raise                             108      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_xltoa                106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_xtoa                 106      2  Code  Lc  convops.o (libc_rv32imac_balanced.a)
+  floorf                            106      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  pllctl_get_div                    106      2  Code  Lc  hpm_clock_drv.c.o
+  can_fill_tx_buffer                104      2  Code  Lc  hpm_can_drv.c.o
+  memset                            104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  strlen                            104      2  Code  Gb  strasmops_rv.o (libc_rv32imac_balanced.a)
+  l1c_dc_flush                      102      2  Code  Gb  hpm_l1c_drv.c.o
+  __SEGGER_RTL_pow10f                98      2  Code  Gb  utilops.o (libc_rv32imac_balanced.a)
+  can_set_node_mode                  98      2  Code  Lc  hpm_can_drv.c.o
+  __fixunssfdi                       96      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  board_init_console                 96      2  Code  Gb  board.c.o
+  core_local_mem_to_sys_address
+                                     96      2  Code  Lc  multicore_common.c.o
+  femc_config_delay_cell             96      2  Code  Lc  hpm_femc_drv.c.o
+  femc_convert_burst_len             96      2  Code  Lc  hpm_femc_drv.c.o
+  board_print_banner                 94      2  Code  Gb  board.c.o
+  main                               94      2  Code  Gb  tran_receTest.c.o
+  system_init                        94      2  Code  Wk  system.c.o
+  femc_ip_cmd_done                   92      2  Code  Lc  hpm_femc_drv.c.o
+  write_pma_cfg                      92      2  Code  Gb  hpm_pmp_drv.c.o
+  write_pmp_cfg                      92      2  Code  Gb  hpm_pmp_drv.c.o
+  can_set_slow_speed_timing          86      2  Code  Lc  hpm_can_drv.c.o
+  uart_default_config                86      2  Code  Gb  hpm_uart_drv.c.o
+  can_set_fast_speed_timing          84      2  Code  Lc  hpm_can_drv.c.o
+  femc_convert_actual_size_to_memory_size
+                                     82      2  Code  Lc  hpm_femc_drv.c.o
+  l1c_op                             82      2  Code  Lc  hpm_l1c_drv.c.o
+  fwrite                             78      2  Code  Wk  fileops.o (libc_rv32imac_balanced.a)
+  share_buffer_init                  78      2  Code  Gb  share_buffer.c.o
+  uart_send_byte                     78      2  Code  Gb  hpm_uart_drv.c.o
+  pllctl_pll_powerdown               76      2  Code  Lc  hpm_pllctl_drv.c.o
+  __floatunsidf                      72      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  pcfg_dcdc_set_voltage              72      2  Code  Gb  hpm_pcfg_drv.c.o
+  board_init_femc_clock              68      2  Code  Gb  board.c.o
+  ldexpf                             68      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  ldexpf.localalias                  68      2  Code  Lc  floatops.o (libc_rv32imac_balanced.a)
+  uart_flush                         64      2  Code  Gb  hpm_uart_drv.c.o
+  __gesf2                            62      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  can_enable_can_fd_iso_mode
+                                     62      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_self_ack                62      2  Code  Lc  hpm_can_drv.c.o
+  can_select_tx_buffer_priority_mode
+                                     62      2  Code  Lc  hpm_can_drv.c.o
+  clock_add_to_group                 62      2  Code  Gb  hpm_clock_drv.c.o
+  clock_update_core_clock            62      2  Code  Gb  hpm_clock_drv.c.o
+  board_init                         60      2  Code  Gb  board.c.o
+  can_disable_error_irq              60      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_tx_rx_irq              60      2  Code  Lc  hpm_can_drv.c.o
+  uart_modem_config                  60      2  Code  Lc  hpm_uart_drv.c.o
+  __ltsf2                            58      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  can_disable_filter                 58      2  Code  Lc  hpm_can_drv.c.o
+  l1c_dc_enable                      58      2  Code  Gb  hpm_l1c_drv.c.o
+  can_disable_ptb_retransmission
+                                     56      2  Code  Lc  hpm_can_drv.c.o
+  can_disable_stb_retransmission
+                                     56      2  Code  Lc  hpm_can_drv.c.o
+  can_reset                          56      2  Code  Lc  hpm_can_drv.c.o
+  get_frequency_for_wdg              56      2  Code  Lc  hpm_clock_drv.c.o
+  __lesf2                            54      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  can_clear_error_interrupt_flags
+                                     54      2  Code  Lc  tran_receTest.c.o
+  ns2cycle                           54      2  Code  Lc  hpm_femc_drv.c.o
+  gpio_read_pin                      52      2  Code  Lc  board.c.o
+  signal                             52      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __fixunsdfsi                       50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __gtsf2                            50      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  sysctl_release_cpu                 50      2  Code  Lc  multicore_common.c.o
+  __SEGGER_RTL_print_padding
+                                     48      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  l1c_ic_enable                      46      2  Code  Gb  hpm_l1c_drv.c.o
+  printf                             46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  sysctl_clock_target_is_busy
+                                     46      2  Code  Lc  hpm_sysctl_drv.c.o
+  vfprintf                           46      2  Code  Wk  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_isctype
+                                     44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_iswctype
+                                     44      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_puts_no_nl            44      2  Code  Lc  execops.o (libc_rv32imac_balanced.a)
+  __eqsf2                            44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __nesf2                            44      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __trunctfsf2                       44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  clock_connect_group_to_cpu
+                                     44      2  Code  Gb  hpm_clock_drv.c.o
+  enable_plic_feature                44      2  Code  Gb  system.c.o
+  exception_handler                  44      2  Code  Wk  trap.c.o
+  frexpf                             44      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  gptmr_start_counter                44      2  Code  Lc  board.c.o
+  pllctl_pll_is_enabled              44      2  Code  Lc  hpm_pllctl_drv.c.o
+  rom_sdp_memcpy                     44      2  Code  Lc  multicore_common.c.o
+  sysctl_clock_set_preset            44      2  Code  Lc  board.c.o
+  __SEGGER_RTL_ascii_mbtowc          42      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  can_enable_error_irq               42      2  Code  Lc  hpm_can_drv.c.o
+  can_enable_tx_rx_irq               42      2  Code  Lc  hpm_can_drv.c.o
+  sysctl_is_cpu_released             42      2  Code  Lc  multicore_common.c.o
+  sysctl_resource_target_is_busy
+                                     42      2  Code  Lc  hpm_sysctl_drv.c.o
+  can_set_transmitter_delay_compensation
+                                     40      2  Code  Lc  hpm_can_drv.c.o
+  init_can_pins                      40      2  Code  Gb  pinmux.c.o
+  pllctl_pll_is_locked               40      2  Code  Lc  hpm_pllctl_drv.c.o
+  share_buffer_item_init             40      2  Code  Gb  share_buffer.c.o
+  __SEGGER_RTL_init_prin_l           38      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __ashldi3                          38      2  Code  Gb  intasmops_rv.o (libc_rv32imac_balanced.a)
+  pllctl_xtal_set_rampup_time
+                                     38      2  Code  Lc  board.c.o
+  get_frequency_for_pwdg             36      2  Code  Lc  hpm_clock_drv.c.o
+  gptmr_check_status                 36      2  Code  Lc  board.c.o
+  sysctl_valid_cpu_index             36      2  Code  Lc  hpm_sysctl_drv.c.o
+  __SEGGER_RTL_prin_flush            34      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  femc_disable                       34      2  Code  Lc  hpm_femc_drv.c.o
+  itoa                               34      2  Code  Wk  convops.o (libc_rv32imac_balanced.a)
+  reset_handler                      32      2  Code  Wk  reset.c.o
+  __SEGGER_RTL_pre_padding           30      2  Code  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_init_copy                 28      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  can_get_error_interrupt_flags
+                                     28      2  Code  Lc  tran_receTest.c.o
+  femc_sw_reset                      28      2  Code  Lc  hpm_femc_drv.c.o
+  gpio_write_port                    28      2  Code  Lc  board.c.o
+  gptmr_enable_irq                   28      2  Code  Lc  board.c.o
+  init_led_pins_as_gpio              28      2  Code  Gb  pinmux.c.o
+  __SEGGER_init_heap                 26      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  can_clear_tx_rx_flags              26      2  Code  Lc  tran_receTest.c.o
+  board_init_can                     24      2  Code  Gb  board.c.o
+  l1c_dc_invalidate_all              24      2  Code  Gb  hpm_l1c_drv.c.o
+  __SEGGER_RTL_init_heap             22      2  Code  Wk  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  femc_enable                        22      2  Code  Lc  hpm_femc_drv.c.o
+  __SEGGER_RTL_ascii_wctomb          20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_current_locale
+                                     20      2  Code  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_init_zero                 20      2  Code  Wk  SEGGER_RV32_crtinit.o (SEGGER_RV32_crtinit_rv32imac_balanced.a)
+  board_get_led_gpio_off_level
+                                     20      2  Code  Gb  board.c.o
+  board_init_sdram_pins              20      2  Code  Gb  board.c.o
+  can_get_tx_rx_flags                20      2  Code  Lc  tran_receTest.c.o
+  gptmr_clear_status                 20      2  Code  Lc  board.c.o
+  __SEGGER_RTL_float32_isnan
+                                     18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_isnormal
+                                     18      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  femc_is_write_cmd                  18      2  Code  Lc  hpm_femc_drv.c.o
+  femc_make_cmd                      18      2  Code  Lc  hpm_femc_drv.c.o
+  syscall_handler                    18      2  Code  Wk  trap.c.o
+  __SEGGER_RTL_ascii_tolower
+                                     16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_towlower
+                                     16      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_stream_write          16      2  Code  Lc  prinops.o (libc_rv32imac_balanced.a)
+  abort                              16      2  Code  Wk  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_toupper
+                                     14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_towupper
+                                     14      2  Code  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_float32_isinf
+                                     14      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  __subsf3                           14      2  Code  Gb  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_X_file_bufsize
+                                     12      2  Code  Gb  hpm_debug_console.c.o
+  __SEGGER_RTL_X_file_stat           12      2  Code  Gb  hpm_debug_console.c.o
+  abs                                10      2  Code  Wk  intops.o (libc_rv32imac_balanced.a)
+  l1c_dc_enable_writearound          10      2  Code  Gb  hpm_l1c_drv.c.o
+  __SEGGER_RTL_float32_signbit
+                                      4      2  Code  Wk  floatops.o (libc_rv32imac_balanced.a)
+  _init                               4      2  Code  Wk  reset.c.o
+  mchtmr_isr                          4      2  Code  Wk  trap.c.o
+  swi_isr                             4      2  Code  Wk  trap.c.o
+  __SEGGER_RTL_SIGNAL_SIG_DFL
+                                      2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_SIGNAL_SIG_ERR
+                                      2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_SIGNAL_SIG_IGN
+                                      2      2  Code  Gb  execops.o (libc_rv32imac_balanced.a)
+  exit                                2      2  Code  Gb  startup.s.o
+  __SEGGER_init_done                         2  Code  Gb  startup.s.o
+  start                                      2  Code  Gb  startup.s.o
+
+Read-write data symbols by name:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+  Symbol name                   Address     Access        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ---------  ----------  -----  ----  --  -----------
+  __RAL_global_locale        0x01080000  tp-0x0800          20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_aSigTab       0x01080064  tp-0x079C          24      4  Zero  Lc  execops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_global_locale
+                             0x01080000  tp-0x0800          20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_heap_globals  0x01080094  tp-0x076C           4      4  Zero  Lc  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  __SEGGER_RTL_locale_ptr    0x01080090  tp-0x0770           4      4  Zero  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_stdout_file   0x0108008C  tp-0x0774           4      4  Zero  Lc  hpm_debug_console.c.o
+  error_flags                0x01080088  tp-0x0778           4      4  Zero  Gb  tran_receTest.c.o
+  g_console_uart             0x01080084  tp-0x077C           4      4  Zero  Lc  hpm_debug_console.c.o
+  has_error                  0x0108009C  tp-0x0764           1         Zero  Gb  tran_receTest.c.o
+  has_new_rcv_msg            0x0108009B  tp-0x0765           1         Zero  Gb  tran_receTest.c.o
+  has_sent_out               0x0108009A  tp-0x0766           1         Zero  Gb  tran_receTest.c.o
+  hpm_core_clock             0x01080080  tp-0x0780           4      4  Zero  Gb  hpm_clock_drv.c.o
+  i.0                        0x01080099  tp-0x0767           1         Zero  Lc  board.c.o
+  invert_led_level           0x01080098  tp-0x0768           1         Zero  Lc  board.c.o
+  ram_buffer                 0x0117C080                 12 000     64  Zero  Gb  tran_receTest.c.o
+  ram_buffer_block           0x0117C000                     16     64  Zero  Gb  tran_receTest.c.o
+  ram_buffer_block_items     0x0117C020                     40     64  Zero  Gb  tran_receTest.c.o
+  s_can_rx_buf               0x01080014  tp-0x07EC          80      4  Zero  Gb  tran_receTest.c.o
+  s_dma_ctx                  0x40C00000                     32      4  None  Lc  multicore_common.c.o
+  stdout                     0x010800A0  tp-0x0760           4      4  Init  Gb  hpm_debug_console.c.o
+  timer_cb                   0x0108007C  tp-0x0784           4      4  Zero  Lc  board.c.o
+
+Read-write data symbols by address:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+     Address     Access  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  ---------  -------------------------  ----------  -----  ----  --  -----------
+  0x01080000  tp-0x0800  __SEGGER_RTL_global_locale
+                                                            20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x01080000  tp-0x0800  __RAL_global_locale                20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x01080014  tp-0x07EC  s_can_rx_buf                       80      4  Zero  Gb  tran_receTest.c.o
+  0x01080064  tp-0x079C  __SEGGER_RTL_aSigTab               24      4  Zero  Lc  execops.o (libc_rv32imac_balanced.a)
+  0x0108007C  tp-0x0784  timer_cb                            4      4  Zero  Lc  board.c.o
+  0x01080080  tp-0x0780  hpm_core_clock                      4      4  Zero  Gb  hpm_clock_drv.c.o
+  0x01080084  tp-0x077C  g_console_uart                      4      4  Zero  Lc  hpm_debug_console.c.o
+  0x01080088  tp-0x0778  error_flags                         4      4  Zero  Gb  tran_receTest.c.o
+  0x0108008C  tp-0x0774  __SEGGER_RTL_stdout_file            4      4  Zero  Lc  hpm_debug_console.c.o
+  0x01080090  tp-0x0770  __SEGGER_RTL_locale_ptr             4      4  Zero  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x01080094  tp-0x076C  __SEGGER_RTL_heap_globals           4      4  Zero  Lc  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  0x01080098  tp-0x0768  invert_led_level                    1         Zero  Lc  board.c.o
+  0x01080099  tp-0x0767  i.0                                 1         Zero  Lc  board.c.o
+  0x0108009A  tp-0x0766  has_sent_out                        1         Zero  Gb  tran_receTest.c.o
+  0x0108009B  tp-0x0765  has_new_rcv_msg                     1         Zero  Gb  tran_receTest.c.o
+  0x0108009C  tp-0x0764  has_error                           1         Zero  Gb  tran_receTest.c.o
+  0x010800A0  tp-0x0760  stdout                              4      4  Init  Gb  hpm_debug_console.c.o
+  0x0117C000             ram_buffer_block                   16     64  Zero  Gb  tran_receTest.c.o
+  0x0117C020             ram_buffer_block_items             40     64  Zero  Gb  tran_receTest.c.o
+  0x0117C080             ram_buffer                     12 000     64  Zero  Gb  tran_receTest.c.o
+  0x40C00000             s_dma_ctx                          32      4  None  Lc  multicore_common.c.o
+
+Read-write data symbols by descending size:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  ram_buffer                     12 000     64  Zero  Gb  tran_receTest.c.o
+  s_can_rx_buf                       80      4  Zero  Gb  tran_receTest.c.o
+  ram_buffer_block_items             40     64  Zero  Gb  tran_receTest.c.o
+  s_dma_ctx                          32      4  None  Lc  multicore_common.c.o
+  __SEGGER_RTL_aSigTab               24      4  Zero  Lc  execops.o (libc_rv32imac_balanced.a)
+  __RAL_global_locale                20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_global_locale
+                                     20      4  Init  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  ram_buffer_block                   16     64  Zero  Gb  tran_receTest.c.o
+  __SEGGER_RTL_heap_globals           4      4  Zero  Lc  heapops_basic.o (heapops_basic_rv32imac_balanced.a)
+  __SEGGER_RTL_locale_ptr             4      4  Zero  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_stdout_file            4      4  Zero  Lc  hpm_debug_console.c.o
+  error_flags                         4      4  Zero  Gb  tran_receTest.c.o
+  g_console_uart                      4      4  Zero  Lc  hpm_debug_console.c.o
+  hpm_core_clock                      4      4  Zero  Gb  hpm_clock_drv.c.o
+  stdout                              4      4  Init  Gb  hpm_debug_console.c.o
+  timer_cb                            4      4  Zero  Lc  board.c.o
+  has_error                           1         Zero  Gb  tran_receTest.c.o
+  has_new_rcv_msg                     1         Zero  Gb  tran_receTest.c.o
+  has_sent_out                        1         Zero  Gb  tran_receTest.c.o
+  i.0                                 1         Zero  Lc  board.c.o
+  invert_led_level                    1         Zero  Lc  board.c.o
+
+Read-only data symbols by name:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+  Symbol name                   Address     Access        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ---------  ----------  -----  ----  --  -----------
+  __SEGGER_RTL_Moeller_inverse_lut
+                             0x8000D95C  gp-0x0524       1 024      4  Cnst  Lc  intops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_aPower2f      0x8000DD5C  gp-0x0124          24      4  Cnst  Lc  utilops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_ctype_map
+                             0x8000DF10  gp+0x0090         128      4  Cnst  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_ascii_ctype_mask
+                             0x8000EA68                     13      4  Cnst  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale      0x8000DE8C  gp+0x000C          12      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_abbrev_day_names
+                             0x8000EA20                     29      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_abbrev_month_names
+                             0x8000E994                     49      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_am_pm_indicator
+                             0x8000F194                      7      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_data
+                             0x8000DE98  gp+0x0018          88      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_date_format
+                             0x8000EB1C                      9      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_date_time_format
+                             0x8000F184                     15      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_day_names
+                             0x8000E60C  gp+0x078C          58      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_month_names
+                             0x8000F19C                     87      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_c_locale_time_format
+                             0x8000EAA4                      9      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_codeset_ascii
+                             0x8000DEF0  gp+0x0070          32      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_data_empty_string
+                             0x8000E980                      1      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_data_utf8_period
+                             0x8000E5D8  gp+0x0758           2      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  __SEGGER_RTL_hex_lc        0x8000DD74  gp-0x010C          16      4  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_hex_uc        0x8000DD84  gp-0x00FC          16      4  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_RTL_ipow10        0x800030A0                    160      8  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  __SEGGER_init_data__       0x80016234                [1 524]      4  Cnst  Lc  [ Linker created ]
+  __SEGGER_init_table__      0x800161C4                  [112]      4  Cnst  Lc  [ Linker created ]
+  fw_info                    0x80001010                    128      4  Cnst  Gb  hpm_bootheader.c.o
+  header                     0x80001000                     16      4  Cnst  Gb  hpm_bootheader.c.o
+  option                     0x80000400                     16      4  Cnst  Gb  board.c.o
+  s_adc_clk_mux_node         0x8000D694  gp-0x07EC           4      4  Cnst  Lc  hpm_clock_drv.c.o
+  s_can_bit_timing_tbl       0x8000F168                     27      4  Cnst  Lc  hpm_can_drv.c.o
+  s_i2s_clk_mux_node         0x8000D698  gp-0x07E8           4      4  Cnst  Lc  hpm_clock_drv.c.o
+  s_wdgs                     0x8000D69C  gp-0x07E4          16      4  Cnst  Lc  hpm_clock_drv.c.o
+  sec_core_img               0x80003144                 42 256      4  Cnst  Gb  sec_core_img.c.o
+  sec_core_img_size          0x80003140                      4      4  Cnst  Gb  sec_core_img.c.o
+
+Read-only data symbols by address:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+     Address     Access  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  ---------  -------------------------  ----------  -----  ----  --  -----------
+  0x80000400             option                             16      4  Cnst  Gb  board.c.o
+  0x80001000             header                             16      4  Cnst  Gb  hpm_bootheader.c.o
+  0x80001010             fw_info                           128      4  Cnst  Gb  hpm_bootheader.c.o
+  0x800030A0             __SEGGER_RTL_ipow10               160      8  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x80003140             sec_core_img_size                   4      4  Cnst  Gb  sec_core_img.c.o
+  0x80003144             sec_core_img                   42 256      4  Cnst  Gb  sec_core_img.c.o
+  0x8000D694  gp-0x07EC  s_adc_clk_mux_node                  4      4  Cnst  Lc  hpm_clock_drv.c.o
+  0x8000D698  gp-0x07E8  s_i2s_clk_mux_node                  4      4  Cnst  Lc  hpm_clock_drv.c.o
+  0x8000D69C  gp-0x07E4  s_wdgs                             16      4  Cnst  Lc  hpm_clock_drv.c.o
+  0x8000D95C  gp-0x0524  __SEGGER_RTL_Moeller_inverse_lut
+                                                         1 024      4  Cnst  Lc  intops.o (libc_rv32imac_balanced.a)
+  0x8000DD5C  gp-0x0124  __SEGGER_RTL_aPower2f              24      4  Cnst  Lc  utilops.o (libc_rv32imac_balanced.a)
+  0x8000DD74  gp-0x010C  __SEGGER_RTL_hex_lc                16      4  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x8000DD84  gp-0x00FC  __SEGGER_RTL_hex_uc                16      4  Cnst  Gb  prinops.o (libc_rv32imac_balanced.a)
+  0x8000DE8C  gp+0x000C  __SEGGER_RTL_c_locale              12      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000DE98  gp+0x0018  __SEGGER_RTL_c_locale_data
+                                                            88      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000DEF0  gp+0x0070  __SEGGER_RTL_codeset_ascii
+                                                            32      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000DF10  gp+0x0090  __SEGGER_RTL_ascii_ctype_map
+                                                           128      4  Cnst  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000E5D8  gp+0x0758  __SEGGER_RTL_data_utf8_period
+                                                             2      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000E60C  gp+0x078C  __SEGGER_RTL_c_locale_day_names
+                                                            58      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000E980             __SEGGER_RTL_data_empty_string
+                                                             1      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000E994             __SEGGER_RTL_c_locale_abbrev_month_names
+                                                            49      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000EA20             __SEGGER_RTL_c_locale_abbrev_day_names
+                                                            29      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000EA68             __SEGGER_RTL_ascii_ctype_mask
+                                                            13      4  Cnst  Lc  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000EAA4             __SEGGER_RTL_c_locale_time_format
+                                                             9      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000EB1C             __SEGGER_RTL_c_locale_date_format
+                                                             9      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000F168             s_can_bit_timing_tbl               27      4  Cnst  Lc  hpm_can_drv.c.o
+  0x8000F184             __SEGGER_RTL_c_locale_date_time_format
+                                                            15      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000F194             __SEGGER_RTL_c_locale_am_pm_indicator
+                                                             7      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x8000F19C             __SEGGER_RTL_c_locale_month_names
+                                                            87      4  Cnst  Gb  mbops.o (mbops_timeops_rv32imac_balanced.a)
+  0x800161C4             __SEGGER_init_table__           [112]      4  Cnst  Lc  [ Linker created ]
+  0x80016234             __SEGGER_init_data__          [1 524]      4  Cnst  Lc  [ Linker created ]
+
+Untyped symbols by name:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+  Symbol name                     Value     Access        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ---------  ----------  -----  ----  --  -----------
+  $x.0                       0x80003000                  [136]      2  Code  Lc  startup.s.o
+  $x.1                       0x00000508                    [4]      4  Init  Lc  startup.s.o
+  __AHB_SRAM_segment_end__   0xF0308000                                ----  Gb  [ Linker created ]
+  __AHB_SRAM_segment_size__  0x00008000                                ----  Gb  [ Linker created ]
+  __AHB_SRAM_segment_start__
+                             0xF0300000                                ----  Gb  [ Linker created ]
+  __AHB_SRAM_segment_used_end__
+                             0xF0300000                                ----  Gb  [ Linker created ]
+  __AHB_SRAM_segment_used_size__
+                             0x00000000                                ----  Gb  [ Linker created ]
+  __AHB_SRAM_segment_used_start__
+                             0xF0300000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_end__   0xF40F2000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_size__  0x00002000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_start__
+                             0xF40F0000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_used_end__
+                             0xF40F0000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_used_size__
+                             0x00000000                                ----  Gb  [ Linker created ]
+  __APB_SRAM_segment_used_start__
+                             0xF40F0000                                ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_end__   0x01140000                                ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_size__  0x000C0000                                ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_start__
+                             0x01080000  tp-0x0800                     ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_used_end__
+                             0x010800A4  tp-0x075C                     ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_used_size__
+                             0x000000A4                                ----  Gb  [ Linker created ]
+  __AXI_SRAM_segment_used_start__
+                             0x01080000  tp-0x0800                     ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_end__
+                             0x80003000                                ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_size__
+                             0x00002000                                ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_start__
+                             0x80001000                                ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_used_end__
+                             0x80001090                                ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_used_size__
+                             0x00000090                                ----  Gb  [ Linker created ]
+  __BOOT_HEADER_segment_used_start__
+                             0x80001000                                ----  Gb  [ Linker created ]
+  __DLM_segment_end__        0x000C0000                                ----  Gb  [ Linker created ]
+  __DLM_segment_size__       0x00040000                                ----  Gb  [ Linker created ]
+  __DLM_segment_start__      0x00080000                                ----  Gb  [ Linker created ]
+  __DLM_segment_used_end__   0x000C0000                                ----  Gb  [ Linker created ]
+  __DLM_segment_used_size__  0x00004000                                ----  Gb  [ Linker created ]
+  __DLM_segment_used_start__
+                             0x000BC000                                ----  Gb  [ Linker created ]
+  __FLASH_segment_end__      0x80800000                                ----  Gb  [ Linker created ]
+  __FLASH_segment_size__     0x007FD000                                ----  Gb  [ Linker created ]
+  __FLASH_segment_start__    0x80003000                                ----  Gb  [ Linker created ]
+  __FLASH_segment_used_end__
+                             0x80016858                                ----  Gb  [ Linker created ]
+  __FLASH_segment_used_size__
+                             0x00013858                                ----  Gb  [ Linker created ]
+  __FLASH_segment_used_start__
+                             0x80003000                                ----  Gb  [ Linker created ]
+  __HEAPSIZE__               0x00004000                                ----  Gb  [ Linker created ]
+  __ILM_segment_end__        0x00040000                                ----  Gb  [ Linker created ]
+  __ILM_segment_size__       0x00040000                                ----  Gb  [ Linker created ]
+  __ILM_segment_start__      0x00000000                                ----  Gb  [ Linker created ]
+  __ILM_segment_used_end__   0x000005DE                                ----  Gb  [ Linker created ]
+  __ILM_segment_used_size__  0x000005DE                                ----  Gb  [ Linker created ]
+  __ILM_segment_used_start__
+                             0x00000000                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_end__
+                             0x41000000                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_size__
+                             0x00400000                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_start__
+                             0x40C00000                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_used_end__
+                             0x40C00020                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_used_size__
+                             0x00000020                                ----  Gb  [ Linker created ]
+  __NONCACHEABLE_RAM_segment_used_start__
+                             0x40C00000                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_end__
+                             0x80001000                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_size__
+                             0x00000C00                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_start__
+                             0x80000400                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_used_end__
+                             0x80000410                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_used_size__
+                             0x00000010                                ----  Gb  [ Linker created ]
+  __NOR_CFG_OPTION_segment_used_start__
+                             0x80000400                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_end__      0x40C00000                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_size__     0x00C00000                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_start__    0x40000000                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_used_end__
+                             0x40004000                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_used_size__
+                             0x00004000                                ----  Gb  [ Linker created ]
+  __SDRAM_segment_used_start__
+                             0x40000000                                ----  Gb  [ Linker created ]
+  __SEGGER_RTL_fdiv_reciprocal_table
+                             0x8000D85C  gp-0x0624         256      4  Cnst  Lc  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  __SHARE_RAM_segment_end__  0x01180000                                ----  Gb  [ Linker created ]
+  __SHARE_RAM_segment_size__
+                             0x00004000                                ----  Gb  [ Linker created ]
+  __SHARE_RAM_segment_start__
+                             0x0117C000                                ----  Gb  [ Linker created ]
+  __SHARE_RAM_segment_used_end__
+                             0x0117EF60                                ----  Gb  [ Linker created ]
+  __SHARE_RAM_segment_used_size__
+                             0x00002F60                                ----  Gb  [ Linker created ]
+  __SHARE_RAM_segment_used_start__
+                             0x0117C000                                ----  Gb  [ Linker created ]
+  __STACKSIZE__              0x00004000                                ----  Gb  [ Linker created ]
+  __app_load_addr__          0x80003000                                ----  Gb  [ Linker created ]
+  __app_offset__             0x00002000                                ----  Gb  [ Linker created ]
+  __boot_header_length__     0x00000090                                ----  Gb  [ Linker created ]
+  __boot_header_load_addr__  0x80001000                                ----  Gb  [ Linker created ]
+  __fsymtab_end              0x8000E879                                ----  Gb  [ Linker created ]
+  __fsymtab_start            0x8000E879                                ----  Gb  [ Linker created ]
+  __global_pointer$          0x8000DE80  gp+0x0000                     ----  Gb  [ Linker created ]
+  __heap_end__               0x40004000                                ----  Gb  [ Linker created ]
+  __heap_start__             0x40000000                                ----  Gb  [ Linker created ]
+  __noncacheable_end__       0x41000000                                ----  Gb  [ Linker created ]
+  __noncacheable_start__     0x40C00000                                ----  Gb  [ Linker created ]
+  __nor_cfg_option_load_addr__
+                             0x80000400                                ----  Gb  [ Linker created ]
+  __rt_init_end              0x8000E879                                ----  Gb  [ Linker created ]
+  __rt_init_start            0x8000E879                                ----  Gb  [ Linker created ]
+  __rtmsymtab_end            0x8000E879                                ----  Gb  [ Linker created ]
+  __rtmsymtab_start          0x8000E879                                ----  Gb  [ Linker created ]
+  __share_mem_end__          0x01180000                                ----  Gb  [ Linker created ]
+  __share_mem_start__        0x0117C000                                ----  Gb  [ Linker created ]
+  __stack_end__              0x000C0000                                ----  Gb  [ Linker created ]
+  __startup_complete         0x80003076                             2  Code  Lc  startup.s.o
+  __thread_pointer$          0x01080800  tp+0x0000                     ----  Gb  [ Linker created ]
+  __usbh_class_info_end__    0x80003088                                ----  Gb  [ Linker created ]
+  __usbh_class_info_start__  0x80003088                                ----  Gb  [ Linker created ]
+  __vector_table             0x00000000                  [512]    512  Init  Gb  startup.s.o
+  __vsymtab_end              0x8000E879                                ----  Gb  [ Linker created ]
+  __vsymtab_start            0x8000E879                                ----  Gb  [ Linker created ]
+  _extram_size               0x01000000                                ----  Gb  [ Linker created ]
+  _flash_size                0x00800000                                ----  Gb  [ Linker created ]
+  _heap_size                 0x00004000                                ----  Gb  [ Linker created ]
+  _stack                     0x000C0000                                ----  Gb  [ Linker created ]
+  _stack_safe                0x000C0000                                ----  Gb  [ Linker created ]
+  _stack_size                0x00004000                                ----  Gb  [ Linker created ]
+  default_irq_handler        0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_1              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_10             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_100            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_101            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_102            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_103            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_104            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_105            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_106            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_107            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_108            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_109            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_11             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_110            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_111            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_112            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_113            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_114            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_115            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_116            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_117            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_118            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_119            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_12             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_120            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_121            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_122            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_123            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_124            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_125            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_126            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_127            0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_13             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_14             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_15             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_16             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_17             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_18             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_19             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_2              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_20             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_21             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_22             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_23             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_24             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_25             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_26             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_27             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_28             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_29             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_3              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_30             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_31             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_32             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_33             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_34             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_35             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_36             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_37             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_38             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_39             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_4              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_40             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_41             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_42             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_43             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_44             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_45             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_46             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_47             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_48             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_49             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_5              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_50             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_51             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_52             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_53             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_54             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_55             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_56             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_57             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_58             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_59             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_6              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_60             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_61             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_62             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_63             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_64             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_65             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_66             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_67             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_68             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_69             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_7              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_70             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_71             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_72             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_73             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_74             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_75             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_76             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_77             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_78             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_79             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_8              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_80             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_81             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_82             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_83             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_84             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_85             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_86             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_87             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_88             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_89             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_9              0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_90             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_91             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_92             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_93             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_94             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_95             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_96             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_97             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_98             0x0000050A                             4  Init  Wk  startup.s.o
+  default_isr_99             0x0000050A                             4  Init  Wk  startup.s.o
+  nmi_handler                0x00000508                    [4]      4  Init  Wk  startup.s.o
+
+Untyped symbols by address:
+
+  Global base (gp) at 0x8000DE80
+  Thread base (tp) at 0x01080800
+  
+       Value     Access  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  ---------  -------------------------  ----------  -----  ----  --  -----------
+  0x00000000             __vector_table                  [512]    512  Init  Gb  startup.s.o
+  0x00000000             __ILM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000000             __ILM_segment_start__                         ----  Gb  [ Linker created ]
+  0x00000000             __APB_SRAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000000             __AHB_SRAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000010             __NOR_CFG_OPTION_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000020             __NONCACHEABLE_RAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000090             __boot_header_length__                        ----  Gb  [ Linker created ]
+  0x00000090             __BOOT_HEADER_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x000000A4             __AXI_SRAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00000508             nmi_handler                       [4]      4  Init  Wk  startup.s.o
+  0x00000508             $x.1                              [4]      4  Init  Lc  startup.s.o
+  0x0000050A             default_isr_99                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_98                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_97                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_96                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_95                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_94                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_93                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_92                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_91                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_90                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_9                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_89                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_88                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_87                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_86                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_85                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_84                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_83                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_82                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_81                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_80                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_8                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_79                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_78                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_77                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_76                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_75                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_74                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_73                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_72                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_71                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_70                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_7                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_69                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_68                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_67                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_66                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_65                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_64                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_63                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_62                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_61                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_60                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_6                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_59                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_58                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_57                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_56                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_55                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_54                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_53                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_52                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_51                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_50                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_5                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_49                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_48                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_47                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_46                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_45                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_44                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_43                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_42                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_41                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_40                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_4                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_39                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_38                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_37                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_36                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_35                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_34                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_33                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_32                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_31                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_30                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_3                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_29                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_28                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_27                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_26                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_25                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_24                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_23                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_22                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_21                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_20                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_2                              4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_19                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_18                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_17                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_16                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_15                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_14                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_13                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_127                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_126                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_125                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_124                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_123                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_122                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_121                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_120                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_12                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_119                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_118                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_117                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_116                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_115                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_114                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_113                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_112                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_111                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_110                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_11                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_109                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_108                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_107                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_106                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_105                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_104                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_103                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_102                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_101                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_100                            4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_10                             4  Init  Wk  startup.s.o
+  0x0000050A             default_isr_1                              4  Init  Wk  startup.s.o
+  0x0000050A             default_irq_handler                        4  Init  Wk  startup.s.o
+  0x000005DE             __ILM_segment_used_size__                     ----  Gb  [ Linker created ]
+  0x000005DE             __ILM_segment_used_end__                      ----  Gb  [ Linker created ]
+  0x00000C00             __NOR_CFG_OPTION_segment_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00002000             __app_offset__                                ----  Gb  [ Linker created ]
+  0x00002000             __BOOT_HEADER_segment_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00002000             __APB_SRAM_segment_size__                     ----  Gb  [ Linker created ]
+  0x00002F60             __SHARE_RAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00004000             _stack_size                                   ----  Gb  [ Linker created ]
+  0x00004000             _heap_size                                    ----  Gb  [ Linker created ]
+  0x00004000             __STACKSIZE__                                 ----  Gb  [ Linker created ]
+  0x00004000             __SHARE_RAM_segment_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00004000             __SDRAM_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00004000             __HEAPSIZE__                                  ----  Gb  [ Linker created ]
+  0x00004000             __DLM_segment_used_size__                     ----  Gb  [ Linker created ]
+  0x00008000             __AHB_SRAM_segment_size__                     ----  Gb  [ Linker created ]
+  0x00013858             __FLASH_segment_used_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x00040000             __ILM_segment_size__                          ----  Gb  [ Linker created ]
+  0x00040000             __ILM_segment_end__                           ----  Gb  [ Linker created ]
+  0x00040000             __DLM_segment_size__                          ----  Gb  [ Linker created ]
+  0x00080000             __DLM_segment_start__                         ----  Gb  [ Linker created ]
+  0x000BC000             __DLM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x000C0000             _stack_safe                                   ----  Gb  [ Linker created ]
+  0x000C0000             _stack                                        ----  Gb  [ Linker created ]
+  0x000C0000             __stack_end__                                 ----  Gb  [ Linker created ]
+  0x000C0000             __DLM_segment_used_end__                      ----  Gb  [ Linker created ]
+  0x000C0000             __DLM_segment_end__                           ----  Gb  [ Linker created ]
+  0x000C0000             __AXI_SRAM_segment_size__                     ----  Gb  [ Linker created ]
+  0x00400000             __NONCACHEABLE_RAM_segment_size__
+                                                                       ----  Gb  [ Linker created ]
+  0x007FD000             __FLASH_segment_size__                        ----  Gb  [ Linker created ]
+  0x00800000             _flash_size                                   ----  Gb  [ Linker created ]
+  0x00C00000             __SDRAM_segment_size__                        ----  Gb  [ Linker created ]
+  0x01000000             _extram_size                                  ----  Gb  [ Linker created ]
+  0x01080000  tp-0x0800  __AXI_SRAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x01080000  tp-0x0800  __AXI_SRAM_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x010800A4  tp-0x075C  __AXI_SRAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x01080800  tp+0x0000  __thread_pointer$                             ----  Gb  [ Linker created ]
+  0x01140000             __AXI_SRAM_segment_end__                      ----  Gb  [ Linker created ]
+  0x0117C000             __share_mem_start__                           ----  Gb  [ Linker created ]
+  0x0117C000             __SHARE_RAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x0117C000             __SHARE_RAM_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x0117EF60             __SHARE_RAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x01180000             __share_mem_end__                             ----  Gb  [ Linker created ]
+  0x01180000             __SHARE_RAM_segment_end__                     ----  Gb  [ Linker created ]
+  0x40000000             __heap_start__                                ----  Gb  [ Linker created ]
+  0x40000000             __SDRAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x40000000             __SDRAM_segment_start__                       ----  Gb  [ Linker created ]
+  0x40004000             __heap_end__                                  ----  Gb  [ Linker created ]
+  0x40004000             __SDRAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x40C00000             __noncacheable_start__                        ----  Gb  [ Linker created ]
+  0x40C00000             __SDRAM_segment_end__                         ----  Gb  [ Linker created ]
+  0x40C00000             __NONCACHEABLE_RAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x40C00000             __NONCACHEABLE_RAM_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x40C00020             __NONCACHEABLE_RAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x41000000             __noncacheable_end__                          ----  Gb  [ Linker created ]
+  0x41000000             __NONCACHEABLE_RAM_segment_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80000400             __nor_cfg_option_load_addr__
+                                                                       ----  Gb  [ Linker created ]
+  0x80000400             __NOR_CFG_OPTION_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x80000400             __NOR_CFG_OPTION_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x80000410             __NOR_CFG_OPTION_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80001000             __boot_header_load_addr__                     ----  Gb  [ Linker created ]
+  0x80001000             __NOR_CFG_OPTION_segment_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80001000             __BOOT_HEADER_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x80001000             __BOOT_HEADER_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x80001090             __BOOT_HEADER_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80003000             __app_load_addr__                             ----  Gb  [ Linker created ]
+  0x80003000             __FLASH_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0x80003000             __FLASH_segment_start__                       ----  Gb  [ Linker created ]
+  0x80003000             __BOOT_HEADER_segment_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80003000             $x.0                            [136]      2  Code  Lc  startup.s.o
+  0x80003076             __startup_complete                         2  Code  Lc  startup.s.o
+  0x80003088             __usbh_class_info_start__                     ----  Gb  [ Linker created ]
+  0x80003088             __usbh_class_info_end__                       ----  Gb  [ Linker created ]
+  0x8000D85C  gp-0x0624  __SEGGER_RTL_fdiv_reciprocal_table
+                                                           256      4  Cnst  Lc  floatasmops_rv.o (libc_rv32imac_balanced.a)
+  0x8000DE80  gp+0x0000  __global_pointer$                             ----  Gb  [ Linker created ]
+  0x8000E879             __vsymtab_start                               ----  Gb  [ Linker created ]
+  0x8000E879             __vsymtab_end                                 ----  Gb  [ Linker created ]
+  0x8000E879             __rtmsymtab_start                             ----  Gb  [ Linker created ]
+  0x8000E879             __rtmsymtab_end                               ----  Gb  [ Linker created ]
+  0x8000E879             __rt_init_start                               ----  Gb  [ Linker created ]
+  0x8000E879             __rt_init_end                                 ----  Gb  [ Linker created ]
+  0x8000E879             __fsymtab_start                               ----  Gb  [ Linker created ]
+  0x8000E879             __fsymtab_end                                 ----  Gb  [ Linker created ]
+  0x80016858             __FLASH_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0x80800000             __FLASH_segment_end__                         ----  Gb  [ Linker created ]
+  0xF0300000             __AHB_SRAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0xF0300000             __AHB_SRAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0xF0300000             __AHB_SRAM_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0xF0308000             __AHB_SRAM_segment_end__                      ----  Gb  [ Linker created ]
+  0xF40F0000             __APB_SRAM_segment_used_start__
+                                                                       ----  Gb  [ Linker created ]
+  0xF40F0000             __APB_SRAM_segment_used_end__
+                                                                       ----  Gb  [ Linker created ]
+  0xF40F0000             __APB_SRAM_segment_start__
+                                                                       ----  Gb  [ Linker created ]
+  0xF40F2000             __APB_SRAM_segment_end__                      ----  Gb  [ Linker created ]
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                      LINK SUMMARY                                       ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory breakdown:
+
+   30 844 bytes read-only  code    + 
+   50 761 bytes read-only  data    =  81 605 bytes read-only (total)
+   45 089 bytes read-write data
+
+Region summary:
+
+  Name        Range                     Size                 Used               Unused       Alignment Loss
+  ----------  -----------------  -----------  -------------------  -------------------  -------------------
+  ILM         00000000-0003ffff      262 144        1 498   0.57%      260 642  99.43%            4   0.00%
+  DLM         00080000-000bffff      262 144       16 384   6.25%      245 760  93.75%            0   0.00%
+  AXI_SRAM    01080000-0113ffff      786 432          161   0.02%      786 271  99.98%            0   0.00%
+  SHARE_RAM   0117c000-0117ffff       16 384       12 128  74.02%        4 256  25.98%            0   0.00%
+  SDRAM       40000000-40bfffff   12 582 912       16 384   0.13%   12 566 528  99.87%            0   0.00%
+  NONCACHEABLE_RAM
+              40c00000-40ffffff    4 194 304           32   0.00%    4 194 272 100.00%            0   0.00%
+  NOR_CFG_OPTION
+              80000400-80000fff        3 072           16   0.52%        3 056  99.48%            0   0.00%
+  BOOT_HEADER
+              80001000-80002fff        8 192          144   1.76%        8 048  98.24%            0   0.00%
+  FLASH       80003000-807fffff    8 376 320       79 947   0.95%    8 296 360  99.05%           13   0.00%
+
+Link complete: 0 errors, 0 warnings, 0 remarks
