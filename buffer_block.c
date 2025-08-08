@@ -284,3 +284,25 @@ void buffer_block_put_big_data(buffer_block_t* block, uint8_t* data, uint16_t le
 
 
 
+typedef union _can_rx_buf {
+    uint32_t buffer[20];                        /**< CAN buffer size */
+    struct {
+        struct {
+            uint32_t id: 29;                    /**< CAN ID */
+            uint32_t : 1;
+            uint32_t error_state_indicator: 1;  /**< Error state indicator */
+        };
+        struct {
+            uint32_t dlc: 4;                   /**< Data length option */
+            uint32_t bitrate_switch: 1;        /**< bitrate switch flag */
+            uint32_t canfd_frame: 1;           /**< CANFD frame flag */
+            uint32_t remote_frame: 1;          /**< Remote frame flag */
+            uint32_t extend_id: 1;             /**< Extended ID flag */
+            uint32_t : 4;
+            uint32_t loopback_message: 1;      /**< Loopback message flag */
+            uint32_t error_type: 3;            /**< Error type */
+            uint32_t cycle_time: 16;           /**< Cycle time */
+        };
+        uint8_t data[];                        /**< Data pointer */
+    };
+} can_receive_buf_t;
